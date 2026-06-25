@@ -1,0 +1,2499 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STRATEGIC HR CONSULTING GROUP | Consultoría y Outsourcing de RRHH en Panamá</title>
+    <meta name="description" content="STRATEGIC HR CONSULTING GROUP: Transformamos el talento en resultados sostenibles. Consultoría de RRHH premium para medianas y grandes empresas en Panamá.">
+    <meta name="keywords" content="consultoría RRHH Panamá, outsourcing recursos humanos, reclutamiento ejecutivo Panamá, gestión del talento, HR consulting Panama">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- EmailJS (para envío real de formularios) -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap');
+        
+        :root {
+            --primary-blue: #0A2540;
+            --accent-blue: #1E40AF;
+        }
+        
+        .corporate-blue {
+            color: #0A2540;
+        }
+        
+        .corporate-bg {
+            background-color: #0A2540;
+        }
+        
+        .section-header {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-weight: 700;
+            line-height: 1.1;
+        }
+        
+        .nav-link {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .nav-link:hover {
+            color: #1E40AF;
+        }
+        
+        .premium-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .premium-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        
+        .service-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgb(15 39 68 / 0.1), 0 4px 6px -4px rgb(15 39 68 / 0.1);
+        }
+        
+        .stat-number {
+            font-variant-numeric: tabular-nums;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, #0A2540 0%, #1E3A5F 100%);
+        }
+        
+        .premium-shadow {
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+        }
+        
+        .corporate-gradient {
+            background: linear-gradient(to right, #0A2540, #1E40AF);
+        }
+        
+        .nav-scrolled {
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            background-color: rgba(255,255,255, 0.98);
+        }
+        
+        .metric-value {
+            font-variant-numeric: tabular-nums;
+        }
+        
+        .modern-grid {
+            background-image: url('data:image/svg+xml,%3Csvg width=%2260%22 height=%2260%22 viewBox=%220 0 60 60%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cg fill-rule=%22evenodd%22%3E%3Cpath fill=%22%23f1f5f9%22 fill-opacity=%22004%22 d=%22M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-10V8h-2v16h-4v2h4v4h2v-4h4v-2h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 6v-4H4v4H0v2h4v4h2V8h4V6H6z%22/%3E%3C/g%3E%3C/svg%27');
+            background-size: 60px 60px;
+        }
+        
+        .executive-text {
+            font-size: 1.05rem;
+            line-height: 1.75;
+        }
+        
+        .kpi-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .kpi-card:hover {
+            transform: translateY(-3px);
+        }
+        
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #e2e8f0, transparent);
+        }
+        
+        .nav-active {
+            color: #0A2540;
+            font-weight: 600;
+        }
+        
+        .value-pill {
+            background: linear-gradient(90deg, #f8fafc, #ffffff);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+        
+        .corporate-btn {
+            transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+        
+        .corporate-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgb(10 37 64 / 0.2), 0 4px 6px -4px rgb(10 37 64 / 0.2);
+        }
+        
+        .subtle-grid {
+            background-image: linear-gradient(#e2e8f0 1px, transparent 1px);
+            background-size: 40px 40px;
+            opacity: 0.06;
+        }
+        
+        .premium-heading {
+            letter-spacing: -0.025em;
+        }
+        
+        .stat-card {
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        
+        .hr-insight-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .hr-insight-card:hover {
+            transform: translateY(-4px);
+        }
+        
+        .modal {
+            animation: fadeInModal 0.3s ease forwards;
+        }
+        
+        .dashboard-metric {
+            transition: all .3s ease;
+        }
+        
+        .professional-shadow {
+            box-shadow: 0 10px 15px -3px rgb(15 39 68 / 0.1), 
+                       0 4px 6px -4px rgb(15 39 68 / 0.1);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-slate-800 bg-white">
+    <!-- Top Bar -->
+    <div class="bg-[#0A2540] text-white text-sm py-2">
+        <div class="max-w-screen-2xl mx-auto px-6">
+            <div class="flex items-center justify-between text-xs md:text-sm">
+                <div class="flex items-center gap-x-6">
+                    <div class="flex items-center">
+                        <i class="fa-solid fa-globe mr-2 text-[#64748B]"></i>
+                        <span class="font-medium">Panamá • Centroamérica • Caribe</span>
+                    </div>
+                    <div class="hidden md:flex items-center gap-x-1 text-[#64748B]">
+                        <span class="font-medium">+15 años de excelencia</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center gap-x-4 text-xs">
+                    <div class="flex items-center">
+                        <i class="fa-solid fa-phone mr-2 text-[#64748B]"></i>
+                        <span class="font-medium">+507 303-4480</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fa-solid fa-envelope mr-2 text-[#64748B]"></i>
+                        <span class="font-medium"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="cba8a4a5bfaaa8bfa48bb8bfb9aabfaeaca2a8a3b9e5bbaa">[email&#160;protected]</a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Navbar -->
+    <nav id="navbar" class="bg-white sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-screen-2xl mx-auto">
+            <div class="px-6 py-5 flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center gap-x-3">
+                    <div class="flex items-center justify-center w-11 h-11 bg-[#0A2540] rounded-xl shadow-inner">
+                        <span class="text-white text-3xl font-bold tracking-tighter">SH</span>
+                    </div>
+                    <div>
+                        <span class="font-bold text-2xl tracking-tighter corporate-blue">STRATEGIC</span>
+                        <span class="font-semibold text-2xl tracking-tighter text-slate-500">HR</span>
+                    </div>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-x-8 text-sm font-medium">
+                    <a href="#home" class="nav-link text-slate-700 hover:text-[#0A2540]">Inicio</a>
+                    <a href="#about" class="nav-link text-slate-700 hover:text-[#0A2540]">Nosotros</a>
+                    <a href="#services" class="nav-link text-slate-700 hover:text-[#0A2540]">Servicios</a>
+                    <a href="#industries" class="nav-link text-slate-700 hover:text-[#0A2540]">Industrias</a>
+                    <a href="#case" class="nav-link text-slate-700 hover:text-[#0A2540]">Casos</a>
+                    <a href="#blog" class="nav-link text-slate-700 hover:text-[#0A2540]">Insights</a>
+                </div>
+                
+                <div class="flex items-center gap-x-3">
+                    <!-- CTA Buttons -->
+                    <a href="#contact" 
+                       class="hidden md:flex items-center px-5 py-2.5 text-sm font-semibold rounded-2xl border border-slate-300 text-slate-700 hover:bg-slate-50 transition-colors">
+                        <span>Agendar llamada</span>
+                    </a>
+                    
+                    <button onclick="showConsultationModal()"
+                            class="hidden md:flex items-center gap-x-2 px-5 py-[13px] bg-[#0A2540] hover:bg-[#0F2744] transition-all text-white text-sm font-semibold rounded-2xl shadow-sm corporate-btn">
+                        <span>Solicitar consulta</span>
+                    </button>
+                    
+                    <!-- Mobile Menu -->
+                    <div class="lg:hidden">
+                        <button id="mobile-menu-btn"
+                                class="w-11 h-11 flex items-center justify-center text-slate-700 hover:bg-slate-100 rounded-2xl transition-colors">
+                            <i class="fa-solid fa-bars text-xl"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t">
+        <div class="px-6 py-6 flex flex-col gap-y-1 text-base font-medium">
+            <a href="#home" class="mobile-nav-link py-3 px-2 text-slate-700 hover:bg-slate-50 rounded-2xl">Inicio</a>
+            <a href="#about" class="mobile-nav-link py-3 px-2 text-slate-700 hover:bg-slate-50 rounded-2xl">Nosotros</a>
+            <a href="#services" class="mobile-nav-link py-3 px-2 text-slate-700 hover:bg-slate-50 rounded-2xl">Servicios</a>
+            <a href="#industries" class="mobile-nav-link py-3 px-2 text-slate-700 hover:bg-slate-50 rounded-2xl">Industrias</a>
+            <a href="#case" class="mobile-nav-link py-3 px-2 text-slate-700 hover:bg-slate-50 rounded-2xl">Casos de Éxito</a>
+            <a href="#blog" class="mobile-nav-link py-3 px-2 text-slate-700 hover:bg-slate-50 rounded-2xl">HR Insights</a>
+            
+            <div class="pt-4 flex flex-col gap-3">
+                <a href="#contact" class="flex justify-center items-center py-3 px-4 text-sm font-semibold rounded-2xl border border-slate-300 text-center">Agendar llamada</a>
+                <button onclick="showConsultationModal(); closeMobileMenu()" 
+                        class="flex justify-center items-center py-[13px] px-4 bg-[#0A2540] text-white text-sm font-semibold rounded-2xl">
+                    Solicitar consulta
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- HERO / HOME -->
+    <section id="home" class="relative">
+        <div class="hero-bg max-w-screen-2xl mx-auto px-6 pt-16 pb-20 md:pt-20 md:pb-24">
+            <div class="grid lg:grid-cols-12 gap-12 items-center max-w-screen-2xl mx-auto">
+                
+                <!-- Hero Content -->
+                <div class="lg:col-span-7 xl:col-span-7">
+                    <div class="max-w-2xl">
+                        <!-- Badge -->
+                        <div class="inline-flex items-center px-4 py-1.5 rounded-3xl bg-white/10 backdrop-blur-md mb-6 border border-white/20">
+                            <div class="flex items-center gap-x-[6px]">
+                                <div class="w-2.5 h-2.5 bg-emerald-400 rounded-full animate-pulse"></div>
+                                <span class="text-white text-xs font-semibold tracking-wider">RECONOCIDOS COMO MEJOR CONSULTORA HR DE PANAMÁ 2025</span>
+                            </div>
+                        </div>
+                        
+                        <h1 class="text-5xl md:text-6xl lg:text-6xl xl:text-7xl leading-[1.05] font-extrabold tracking-tighter text-white premium-heading">
+                            Transformamos el <span class="bg-clip-text text-transparent bg-gradient-to-r from-white to-slate-200">talento</span> en resultados sostenibles.
+                        </h1>
+                        
+                        <p class="mt-6 text-xl text-slate-300 max-w-lg leading-relaxed">
+                            Consultoría estratégica de Recursos Humanos para empresas medianas y grandes. 
+                            Soluciones que impulsan el crecimiento y la competitividad en Panamá.
+                        </p>
+                        
+                        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-3 mt-9">
+                            <button onclick="document.getElementById('services').scrollIntoView({ behavior: 'smooth' })" 
+                                    class="group flex items-center justify-center px-7 py-[15px] bg-white hover:bg-slate-50 transition-all text-[#0A2540] font-extrabold text-base rounded-3xl shadow-lg px-8">
+                                <span>Explorar servicios</span>
+                                <i class="fa-solid fa-arrow-right ml-3 group-active:ml-4 transition-all"></i>
+                            </button>
+                            
+                            <button onclick="showConsultationModal()"
+                                    class="group flex items-center justify-center gap-x-3 px-7 py-[15px] border border-white/40 hover:bg-white/10 transition-colors text-white font-semibold text-base rounded-3xl px-6">
+                                <i class="fa-regular fa-calendar mr-1.5"></i>
+                                <span>Agendar consulta ejecutiva</span>
+                            </button>
+                        </div>
+                        
+                        <div class="mt-8 flex items-center gap-x-3">
+                            <div class="flex -space-x-2">
+                                <div class="w-7 h-7 ring-2 ring-white/60 rounded-full overflow-hidden border border-white/30"><img src="https://i.pravatar.cc/28?img=28" class="w-full h-full object-cover"></div>
+                                <div class="w-7 h-7 ring-2 ring-white/60 rounded-full overflow-hidden border border-white/30"><img src="https://i.pravatar.cc/28?img=32" class="w-full h-full object-cover"></div>
+                                <div class="w-7 h-7 ring-2 ring-white/60 rounded-full overflow-hidden border border-white/30"><img src="https://i.pravatar.cc/28?img=40" class="w-full h-full object-cover"></div>
+                            </div>
+                            <span class="text-xs text-white/70 font-medium">Más de 250 empresas nos han elegido</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hero Visual -->
+                <div class="lg:col-span-5 xl:col-span-5 relative hidden lg:block">
+                    <div class="relative">
+                        <div class="bg-white rounded-3xl premium-shadow p-2">
+                            <div class="bg-slate-50 rounded-[2rem] overflow-hidden border border-slate-100">
+                                
+                                <!-- Executive Info Card (sin foto) -->
+                                <div class="p-6">
+                                    <div class="flex items-center gap-4">
+                                        <div class="w-14 h-14 bg-[#0A2540] rounded-2xl flex items-center justify-center flex-shrink-0">
+                                            <i class="fa-solid fa-user-tie text-white text-3xl"></i>
+                                        </div>
+                                        <div>
+                                            <div class="font-semibold text-lg">Elvis Pardales</div>
+                                            <div class="text-sm text-slate-600">Fundador y Director Ejecutivo</div>
+                                            <div class="mt-1 text-xs text-emerald-600 font-semibold">+15 años de experiencia</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="mt-5 pt-4 border-t text-xs text-slate-600">
+                                        <div class="flex items-center gap-2">
+                                            <i class="fa-solid fa-check-circle text-emerald-500"></i>
+                                            <span>Ex-Head of Talent, Grupo Motta</span>
+                                        </div>
+                                        <div class="mt-1">MBA, INCAE Business School</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="px-6 pb-5 pt-1 bg-white flex items-center justify-between border-t">
+                                    <div class="flex items-center gap-x-2">
+                                        <div class="text-xs font-semibold">ISO 9001:2015</div>
+                                    </div>
+                                    <div class="text-xs px-2 py-0.5 bg-emerald-100 text-emerald-700 font-bold rounded px-3">Certificado</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Trust bar -->
+        <div class="max-w-screen-2xl mx-auto border-t">
+            <div class="px-6 py-5">
+                <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
+                    <div class="flex items-center gap-x-[5px]">
+                        <span class="text-xs font-bold text-slate-400 tracking-wider">CONFIAN DE</span>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-x-7 gap-y-3 text-sm">
+                        <div class="font-bold text-slate-400 text-sm">Grupo Bancolombia</div>
+                        <div class="font-bold text-slate-400 text-sm">Canal 13</div>
+                        <div class="font-bold text-slate-400 text-sm">Grupo Motta</div>
+                        <div class="font-bold text-slate-400 text-sm">Panama Ports</div>
+                        <div class="font-bold text-slate-400 text-sm">TechSolutions</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- VALUE PROPOSITION + STATS -->
+    <section class="max-w-screen-2xl mx-auto px-6 pt-9 pb-4">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-end">
+            
+            <!-- Value prop -->
+            <div class="lg:col-span-7">
+                <div class="max-w-xl">
+                    <h2 class="text-3xl font-extrabold tracking-tight corporate-blue">Resultados tangibles. <span class="font-semibold text-slate-400">Transformación real.</span></h2>
+                    <p class="mt-3 text-lg text-slate-600">Nuestros clientes experimentan un promedio de 38% de mejora en retención de talento y un 25% de incremento en productividad en los primeros 12 meses.</p>
+                </div>
+            </div>
+            
+            <!-- Quick stats inline -->
+            <div class="lg:col-span-5">
+                <div class="grid grid-cols-3 gap-3">
+                    <div class="px-4 py-3 bg-white border border-slate-100 rounded-3xl">
+                        <div class="text-xs font-bold text-slate-500">TASA DE RETENCIÓN</div>
+                        <div class="flex items-baseline"><span class="text-3xl font-extrabold corporate-blue">92</span><span class="font-bold text-slate-400 text-lg">%</span></div>
+                        <div class="text-xs font-medium text-emerald-600">+14% vs industria</div>
+                    </div>
+                    <div class="px-4 py-3 bg-white border border-slate-100 rounded-3xl">
+                        <div class="text-xs font-bold text-slate-500">CLIENTES ACTIVOS</div>
+                        <div class="flex items-baseline"><span class="text-3xl font-extrabold corporate-blue">247</span></div>
+                        <div class="text-xs font-medium text-emerald-600">En 5 países</div>
+                    </div>
+                    <div class="px-4 py-3 bg-white border border-slate-100 rounded-3xl">
+                        <div class="text-xs font-bold text-slate-500">NPS PROMEDIO</div>
+                        <div class="flex items-baseline"><span class="text-3xl font-extrabold corporate-blue">87</span></div>
+                        <div class="text-xs font-medium text-emerald-600">Excelente</div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- ANIMATED STATISTICS -->
+    <section class="max-w-screen-2xl mx-auto px-6 py-5">
+        <div class="bg-slate-50 border border-slate-100 rounded-3xl p-6 md:p-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                
+                <div class="stat-card flex items-center gap-x-4">
+                    <div class="w-12 h-12 flex-shrink-0 bg-[#0A2540] rounded-2xl flex items-center justify-center">
+                        <i class="fa-solid fa-calendar-check text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs font-extrabold uppercase tracking-wider text-slate-400">Años de experiencia</div>
+                        <div id="stat-years" class="text-4xl font-extrabold text-[#0A2540] stat-number">15</div>
+                        <div class="text-xs font-semibold text-slate-500">Desde 2011</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card flex items-center gap-x-4">
+                    <div class="w-12 h-12 flex-shrink-0 bg-[#0A2540] rounded-2xl flex items-center justify-center">
+                        <i class="fa-solid fa-building text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs font-extrabold uppercase tracking-wider text-slate-400">Empresas atendidas</div>
+                        <div id="stat-clients" class="text-4xl font-extrabold text-[#0A2540] stat-number">250</div>
+                        <div class="text-xs font-semibold text-slate-500">+30 nuevos en 2025</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card flex items-center gap-x-4">
+                    <div class="w-12 h-12 flex-shrink-0 bg-[#0A2540] rounded-2xl flex items-center justify-center">
+                        <i class="fa-solid fa-users text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs font-extrabold uppercase tracking-wider text-slate-400">Posiciones cubiertas</div>
+                        <div id="stat-positions" class="text-4xl font-extrabold text-[#0A2540] stat-number">5800</div>
+                        <div class="text-xs font-semibold text-slate-500">Nivel ejecutivo y senior</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card flex items-center gap-x-4">
+                    <div class="w-12 h-12 flex-shrink-0 bg-[#0A2540] rounded-2xl flex items-center justify-center">
+                        <i class="fa-solid fa-chart-line text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs font-extrabold uppercase tracking-wider text-slate-400">Mejora en productividad</div>
+                        <div class="flex items-baseline"><span id="stat-productivity" class="text-4xl font-extrabold text-[#0A2540] stat-number">34</span><span class="font-bold text-2xl text-slate-400">%</span></div>
+                        <div class="text-xs font-semibold text-slate-500">Promedio cliente</div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <!-- WHY CHOOSE US -->
+    <section class="max-w-screen-2xl mx-auto px-6 py-14">
+        <div class="flex flex-col lg:flex-row gap-10 items-start">
+            
+            <div class="lg:w-5/12">
+                <div class="sticky top-24">
+                    <span class="px-3.5 py-1 text-xs font-extrabold bg-[#0A2540] text-white rounded-2xl px-4 py-1.5">POR QUÉ ELEGIRNOS</span>
+                    <h2 class="mt-4 text-4xl font-extrabold tracking-tight corporate-blue leading-none">Una consultora que realmente entrega resultados.</h2>
+                    <p class="mt-4 text-slate-600 executive-text">No ofrecemos soluciones genéricas. Diseñamos estrategias personalizadas con metodologías probadas y un enfoque data-driven.</p>
+                    
+                    <div class="mt-6 flex items-center gap-3">
+                        <button onclick="document.getElementById('about').scrollIntoView({ behavior: 'smooth' })" 
+                                class="px-6 py-[9px] text-sm font-extrabold rounded-3xl flex items-center gap-x-2 border border-slate-300 hover:bg-slate-50 transition-colors">
+                            <span>Conocer nuestra metodología</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lg:w-7/12">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    
+                    <div class="premium-card flex gap-4 bg-white border border-slate-100 p-5 rounded-3xl">
+                        <div class="w-11 h-11 flex-shrink-0 rounded-2xl bg-emerald-100 flex items-center justify-center">
+                            <i class="fa-solid fa-tachometer-alt text-emerald-600 text-2xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-extrabold text-base">Enfoque basado en datos</h4>
+                            <p class="text-sm text-slate-600 mt-1">Utilizamos People Analytics y dashboards en tiempo real para tomar decisiones informadas y medir el ROI de cada iniciativa.</p>
+                            <div class="mt-3 text-xs text-emerald-700 flex items-center font-bold"><i class="fa-solid fa-check mr-1.5"></i> <span>92% de clientes reportan ROI positivo</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="premium-card flex gap-4 bg-white border border-slate-100 p-5 rounded-3xl">
+                        <div class="w-11 h-11 flex-shrink-0 rounded-2xl bg-blue-100 flex items-center justify-center">
+                            <i class="fa-solid fa-user-tie text-blue-700 text-2xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-extrabold text-base">Equipo senior de consultores</h4>
+                            <p class="text-sm text-slate-600 mt-1">Profesionales con experiencia en multinacionales y más de 10 años promedio en el sector. Ex-Deloitte, Mercer y Korn Ferry.</p>
+                            <div class="mt-3">
+                                <div class="flex -space-x-1 items-center">
+                                    <div class="px-2 py-1 rounded-xl text-xs bg-blue-100 flex items-center text-blue-700 font-extrabold"><span>12 PhD</span></div>
+                                    <div class="px-2 py-1 rounded-xl text-xs bg-blue-100 flex items-center text-blue-700 font-extrabold"><span>27 MBAs</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="premium-card flex gap-4 bg-white border border-slate-100 p-5 rounded-3xl">
+                        <div class="w-11 h-11 flex-shrink-0 rounded-2xl bg-violet-100 flex items-center justify-center">
+                            <i class="fa-solid fa-globe text-violet-700 text-2xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-extrabold text-base">Presencia regional</h4>
+                            <p class="text-sm text-slate-600 mt-1">Sede en Panamá con oficinas en Costa Rica, Colombia y Miami. Atendemos a empresas con operaciones multinacionales.</p>
+                            <div class="mt-2 text-xs"><span class="font-bold">+45 proyectos en 2025</span> fuera de Panamá.</div>
+                        </div>
+                    </div>
+                    
+                    <div class="premium-card flex gap-4 bg-white border border-slate-100 p-5 rounded-3xl">
+                        <div class="w-11 h-11 flex-shrink-0 rounded-2xl bg-amber-100 flex items-center justify-center">
+                            <i class="fa-solid fa-handshake text-amber-600 text-2xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-extrabold text-base">Garantía de resultados</h4>
+                            <p class="text-sm text-slate-600 mt-1">Ofrecemos modelos de pago por resultados y contratos con KPIs medibles. Compromiso real con el éxito de nuestros clientes.</p>
+                            <div class="mt-2 flex items-center text-xs font-extrabold"><span class="px-2.5 py-0.5 bg-amber-100 text-amber-600 rounded-xl text-[10px]">Garantía 12 meses</span></div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- ABOUT US -->
+    <section id="about" class="max-w-screen-2xl mx-auto px-6 py-16 bg-slate-50 border-t border-b">
+        <div class="max-w-screen-xl mx-auto">
+            <div class="grid lg:grid-cols-12 gap-x-8 gap-y-10">
+                
+                <!-- Left: Overview -->
+                <div class="lg:col-span-5">
+                    <div>
+                        <span class="px-4 py-1 text-xs tracking-wider font-extrabold bg-white border border-slate-200 shadow-sm text-[#0A2540] rounded-3xl px-4 py-[6px]">SOBRE NOSOTROS</span>
+                        
+                        <h2 class="mt-5 text-4xl font-extrabold tracking-tighter corporate-blue">Líderes en consultoría estratégica de RRHH desde 2011.</h2>
+                        
+                        <div class="mt-6 text-slate-600">
+                            <p class="executive-text">STRATEGIC HR CONSULTING GROUP nació con la misión de profesionalizar la gestión del talento en Panamá y la región, combinando la mejor práctica internacional con un profundo conocimiento del mercado local.</p>
+                            
+                            <div class="mt-4 flex items-center gap-x-2">
+                                <div class="flex items-center">
+                                    <span class="font-extrabold">Fundado por:</span>
+                                </div>
+                                <div>
+                                    <span class="font-semibold">Elvis Pardales</span>
+                                    <span class="block text-xs text-slate-500">Ex-Head of Talent, Grupo Motta | MBA, INCAE Business School</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-7 flex items-center gap-2">
+                            <div class="px-3 py-1 text-xs flex items-center font-extrabold rounded-2xl bg-white border px-3.5 text-slate-700">
+                                <i class="fa-solid fa-award mr-2 text-amber-400"></i> 
+                                <span class="font-bold text-xs">Top 3 HR Consulting LATAM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-7">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        
+                        <!-- Mission -->
+                        <div class="bg-white p-5 rounded-3xl border border-slate-100">
+                            <div class="flex items-center gap-x-3 mb-3">
+                                <i class="fa-solid fa-bullseye text-[#0A2540] text-xl"></i>
+                                <span class="font-extrabold text-lg">Nuestra Misión</span>
+                            </div>
+                            <p class="text-sm leading-relaxed text-slate-600">Transformar la gestión del capital humano en una ventaja competitiva estratégica para nuestros clientes, impulsando culturas de alto desempeño y resultados sostenibles.</p>
+                        </div>
+                        
+                        <!-- Vision -->
+                        <div class="bg-white p-5 rounded-3xl border border-slate-100">
+                            <div class="flex items-center gap-x-3 mb-3">
+                                <i class="fa-solid fa-eye text-[#0A2540] text-xl"></i>
+                                <span class="font-extrabold text-lg">Nuestra Visión</span>
+                            </div>
+                            <p class="text-sm leading-relaxed text-slate-600">Ser la consultora de referencia en Latinoamérica para la transformación del talento, reconocida por la excelencia, innovación y resultados medibles.</p>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+                <!-- Core Values -->
+                <div class="lg:col-span-12 pt-4">
+                    <div class="mb-4">
+                        <span class="font-bold text-xs tracking-wider px-1">NUESTROS VALORES</span>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+                        <div class="value-pill px-4 py-3 rounded-3xl flex items-center gap-3 border border-slate-100">
+                            <div><i class="fa-solid fa-shield-halved text-xl text-[#0A2540]"></i></div>
+                            <div class="text-sm"><span class="font-extrabold">Integridad</span><br><span class="text-xs text-slate-500">Transparencia y ética en todo</span></div>
+                        </div>
+                        <div class="value-pill px-4 py-3 rounded-3xl flex items-center gap-3 border border-slate-100">
+                            <div><i class="fa-solid fa-trophy text-xl text-[#0A2540]"></i></div>
+                            <div class="text-sm"><span class="font-extrabold">Excelencia</span><br><span class="text-xs text-slate-500">Calidad superior en cada entrega</span></div>
+                        </div>
+                        <div class="value-pill px-4 py-3 rounded-3xl flex items-center gap-3 border border-slate-100">
+                            <div><i class="fa-solid fa-lightbulb text-xl text-[#0A2540]"></i></div>
+                            <div class="text-sm"><span class="font-extrabold">Innovación</span><br><span class="text-xs text-slate-500">Soluciones de vanguardia</span></div>
+                        </div>
+                        <div class="value-pill px-4 py-3 rounded-3xl flex items-center gap-3 border border-slate-100">
+                            <div><i class="fa-solid fa-handshake text-xl text-[#0A2540]"></i></div>
+                            <div class="text-sm"><span class="font-extrabold">Colaboración</span><br><span class="text-xs text-slate-500">Alianza verdadera con el cliente</span></div>
+                        </div>
+                        <div class="value-pill px-4 py-3 rounded-3xl flex items-center gap-3 border border-slate-100">
+                            <div><i class="fa-solid fa-chart-bar text-xl text-[#0A2540]"></i></div>
+                            <div class="text-sm"><span class="font-extrabold">Impacto</span><br><span class="text-xs text-slate-500">Resultados medibles y sostenibles</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Methodology -->
+                <div class="lg:col-span-12 mt-4 pt-4 border-t">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                        <div>
+                            <span class="font-extrabold text-lg">Nuestra metodología: <span class="font-semibold text-[#0A2540]">STRATEGIC 5D</span></span>
+                        </div>
+                        <div class="text-xs text-slate-400 font-medium mt-1 md:mt-0">Probada en más de 250 proyectos</div>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 md:grid-cols-5 gap-3">
+                        <div class="bg-white border border-slate-100 p-4 rounded-3xl">
+                            <div class="flex items-center mb-2"><span class="font-extrabold text-xs px-2 py-1 bg-[#0A2540] text-white rounded-xl text-center w-fit px-2.5">01</span></div>
+                            <div class="font-extrabold">Diagnóstico</div>
+                            <div class="text-xs mt-1 text-slate-500">Evaluación integral de la organización y el talento.</div>
+                        </div>
+                        <div class="bg-white border border-slate-100 p-4 rounded-3xl">
+                            <div class="flex items-center mb-2"><span class="font-extrabold text-xs px-2 py-1 bg-[#0A2540] text-white rounded-xl text-center w-fit px-2.5">02</span></div>
+                            <div class="font-extrabold">Diseño</div>
+                            <div class="text-xs mt-1 text-slate-500">Estrategia personalizada y roadmap de transformación.</div>
+                        </div>
+                        <div class="bg-white border border-slate-100 p-4 rounded-3xl">
+                            <div class="flex items-center mb-2"><span class="font-extrabold text-xs px-2 py-1 bg-[#0A2540] text-white rounded-xl text-center w-fit px-2.5">03</span></div>
+                            <div class="font-extrabold">Desarrollo</div>
+                            <div class="text-xs mt-1 text-slate-500">Implementación de soluciones y capacitación.</div>
+                        </div>
+                        <div class="bg-white border border-slate-100 p-4 rounded-3xl">
+                            <div class="flex items-center mb-2"><span class="font-extrabold text-xs px-2 py-1 bg-[#0A2540] text-white rounded-xl text-center w-fit px-2.5">04</span></div>
+                            <div class="font-extrabold">Despliegue</div>
+                            <div class="text-xs mt-1 text-slate-500">Ejecución operativa con soporte continuo.</div>
+                        </div>
+                        <div class="bg-white border border-slate-100 p-4 rounded-3xl">
+                            <div class="flex items-center mb-2"><span class="font-extrabold text-xs px-2 py-1 bg-[#0A2540] text-white rounded-xl text-center w-fit px-2.5">05</span></div>
+                            <div class="font-extrabold">Optimización</div>
+                            <div class="text-xs mt-1 text-slate-500">Monitoreo, ajustes y medición continua de KPIs.</div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <!-- SERVICES -->
+    <section id="services" class="max-w-screen-2xl mx-auto px-6 py-14">
+        <div class="max-w-screen-xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-8">
+                <div>
+                    <span class="px-4 text-xs font-extrabold tracking-wider py-1 bg-slate-100 text-slate-600 rounded-3xl px-4">SERVICIOS</span>
+                    <h2 class="mt-2 text-4xl font-extrabold tracking-tighter corporate-blue">Soluciones integrales de RRHH</h2>
+                    <p class="text-lg mt-1.5 text-slate-600">Diseñadas para medianas y grandes empresas que buscan resultados medibles.</p>
+                </div>
+                <div class="mt-5 md:mt-0">
+                    <a href="#contact" class="inline-flex items-center gap-x-2 text-sm font-bold px-5 py-3 border border-slate-300 rounded-3xl hover:bg-slate-50 transition-colors text-[#0A2540]">
+                        <span>Ver todos los servicios</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+                
+                <!-- Service 1 -->
+                <div onclick="showServiceModal(0)" class="service-card cursor-pointer bg-white border border-slate-100 p-5 rounded-3xl hover:border-[#0A2540]/30">
+                    <div class="flex items-center justify-between">
+                        <div class="w-10 h-10 flex-shrink-0 bg-blue-100 rounded-2xl flex items-center justify-center">
+                            <i class="fa-solid fa-search text-blue-700 fa-lg"></i>
+                        </div>
+                        <span class="text-xs font-bold px-3 py-[1px] bg-blue-50 text-blue-600 rounded-2xl">Core</span>
+                    </div>
+                    <div class="mt-5">
+                        <h3 class="font-extrabold text-lg">Reclutamiento y Selección</h3>
+                        <p class="text-sm mt-2 leading-snug text-slate-600">Búsqueda, evaluación y atracción de talento ejecutivo y especializado. Incluye headhunting y assessment centers.</p>
+                    </div>
+                    <div class="mt-4 flex items-center text-xs font-bold text-blue-700">
+                        <span>Ver detalles</span> <i class="fa-solid fa-chevron-right ml-1.5 text-xs"></i>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div onclick="showServiceModal(1)" class="service-card cursor-pointer bg-white border border-slate-100 p-5 rounded-3xl hover:border-[#0A2540]/30">
+                    <div class="flex items-center justify-between">
+                        <div class="w-10 h-10 flex-shrink-0 bg-emerald-100 rounded-2xl flex items-center justify-center">
+                            <i class="fa-solid fa-handshake text-emerald-700 fa-lg"></i>
+                        </div>
+                        <span class="text-xs font-bold px-3 py-[1px] bg-emerald-50 text-emerald-700 rounded-2xl">Outsourcing</span>
+                    </div>
+                    <div class="mt-5">
+                        <h3 class="font-extrabold text-lg">HR Outsourcing</h3>
+                        <p class="text-sm mt-2 leading-snug text-slate-600">Gestión completa o parcial del área de RRHH. Incluye payroll, administración de beneficios y procesos de talento.</p>
+                    </div>
+                    <div class="mt-4 flex items-center text-xs font-bold text-emerald-700">
+                        <span>Ver detalles</span> <i class="fa-solid fa-chevron-right ml-1.5 text-xs"></i>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div onclick="showServiceModal(2)" class="service-card cursor-pointer bg-white border border-slate-100 p-5 rounded-3xl hover:border-[#0A2540]/30">
+                    <div class="flex items-center justify-between">
+                        <div class="w-10 h-10 flex-shrink-0 bg-violet-100 rounded-2xl flex items-center justify-center">
+                            <i class="fa-solid fa-wallet text-violet-700 fa-lg"></i>
+                        </div>
+                        <span class="text-xs font-bold px-3 py-[1px] bg-violet-50 text-violet-700 rounded-2xl">Estratégico</span>
+                    </div>
+                    <div class="mt-5">
+                        <h3 class="font-extrabold text-lg">Compensación y Beneficios</h3>
+                        <p class="text-sm mt-2 leading-snug text-slate-600">Diseño de paquetes competitivos, benchmarking salarial, planes de incentivos y programas de retención.</p>
+                    </div>
+                    <div class="mt-4 flex items-center text-xs font-bold text-violet-700">
+                        <span>Ver detalles</span> <i class="fa-solid fa-chevron-right ml-1.5 text-xs"></i>
+                    </div>
+                </div>
+                
+                <!-- Service 4 -->
+                <div onclick="showServiceModal(3)" class="service-card cursor-pointer bg-white border border-slate-100 p-5 rounded-3xl hover:border-[#0A2540]/30">
+                    <div class="flex items-center justify-between">
+                        <div class="w-10 h-10 flex-shrink-0 bg-amber-100 rounded-2xl flex items-center justify-center">
+                            <i class="fa-solid fa-graduation-cap text-amber-700 fa-lg"></i>
+                        </div>
+                        <span class="text-xs font-bold px-3 py-[1px] bg-amber-50 text-amber-700 rounded-2xl">Desarrollo</span>
+                    </div>
+                    <div class="mt-5">
+                        <h3 class="font-extrabold text-lg">Aprendizaje y Desarrollo</h3>
+                        <p class="text-sm mt-2 leading-snug text-slate-600">Diseño e implementación de programas de capacitación, liderazgo, upskilling y academias corporativas.</p>
+                    </div>
+                    <div class="mt-4 flex items-center text-xs font-bold text-amber-700">
+                        <span>Ver detalles</span> <i class="fa-solid fa-chevron-right ml-1.5 text-xs"></i>
+                    </div>
+                </div>
+                
+                <!-- Service 5 -->
+                <div onclick="showServiceModal(4)" class="service-card cursor-pointer bg-white border border-slate-100 p-5 rounded-3xl hover:border-[#0A2540]/30">
+                    <div class="flex items-center justify-between">
+                        <div class="w-10 h-10 flex-shrink-0 bg-rose-100 rounded-2xl flex items-center justify-center">
+                            <i class="fa-solid fa-chart-bar text-rose-700 fa-lg"></i>
+                        </div>
+                        <span class="text-xs font-bold px-3 py-[1px] bg-rose-50 text-rose-700 rounded-2xl">Gestión</span>
+                    </div>
+                    <div class="mt-5">
+                        <h3 class="font-extrabold text-lg">Gestión del Desempeño</h3>
+                        <p class="text-sm mt-2 leading-snug text-slate-600">Implementación de sistemas de evaluación, OKRs, feedback continuo y planes de desarrollo individualizados.</p>
+                    </div>
+                    <div class="mt-4 flex items-center text-xs font-bold text-rose-700">
+                        <span>Ver detalles</span> <i class="fa-solid fa-chevron-right ml-1.5 text-xs"></i>
+                    </div>
+                </div>
+                
+                <!-- Service 6 -->
+                <div onclick="showServiceModal(5)" class="service-card cursor-pointer bg-white border border-slate-100 p-5 rounded-3xl hover:border-[#0A2540]/30">
+                    <div class="flex items-center justify-between">
+                        <div class="w-10 h-10 flex-shrink-0 bg-teal-100 rounded-2xl flex items-center justify-center">
+                            <i class="fa-solid fa-chart-line text-teal-700 fa-lg"></i>
+                        </div>
+                        <span class="text-xs font-bold px-3 py-[1px] bg-teal-50 text-teal-700 rounded-2xl">Analytics</span>
+                    </div>
+                    <div class="mt-5">
+                        <h3 class="font-extrabold text-lg">People Analytics</h3>
+                        <p class="text-sm mt-2 leading-snug text-slate-600">Análisis avanzado de datos de RRHH, dashboards ejecutivos, predicción de rotación y modelos de engagement.</p>
+                    </div>
+                    <div class="mt-4 flex items-center text-xs font-bold text-teal-700">
+                        <span>Ver detalles</span> <i class="fa-solid fa-chevron-right ml-1.5 text-xs"></i>
+                    </div>
+                </div>
+                
+                <!-- Service 7 -->
+                <div onclick="showServiceModal(6)" class="service-card cursor-pointer bg-white border border-slate-100 p-5 rounded-3xl hover:border-[#0A2540]/30">
+                    <div class="flex items-center justify-between">
+                        <div class="w-10 h-10 flex-shrink-0 bg-indigo-100 rounded-2xl flex items-center justify-center">
+                            <i class="fa-solid fa-sitemap text-indigo-700 fa-lg"></i>
+                        </div>
+                        <span class="text-xs font-bold px-3 py-[1px] bg-indigo-50 text-indigo-700 rounded-2xl">Estratégico</span>
+                    </div>
+                    <div class="mt-5">
+                        <h3 class="font-extrabold text-lg">Desarrollo Organizacional</h3>
+                        <p class="text-sm mt-2 leading-snug text-slate-600">Transformación cultural, diseño de estructuras organizativas, gestión del cambio y reestructuraciones.</p>
+                    </div>
+                    <div class="mt-4 flex items-center text-xs font-bold text-indigo-700">
+                        <span>Ver detalles</span> <i class="fa-solid fa-chevron-right ml-1.5 text-xs"></i>
+                    </div>
+                </div>
+                
+                <div class="hidden xl:block bg-gradient-to-br from-[#0A2540] to-[#1E3A5F] p-5 rounded-3xl text-white">
+                    <div class="flex flex-col h-full justify-between">
+                        <div>
+                            <div class="font-extrabold">¿Necesita una solución personalizada?</div>
+                            <p class="text-sm opacity-80 mt-2">Nuestros consultores diseñan paquetes a medida para sus necesidades específicas.</p>
+                        </div>
+                        <div>
+                            <button onclick="showConsultationModal()" class="mt-3 w-full px-4 py-[10px] bg-white text-[#0A2540] rounded-2xl font-extrabold text-sm flex items-center justify-center gap-2 hover:bg-slate-100 transition-colors">
+                                <span>Solicitar propuesta</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <!-- INDUSTRIES -->
+    <section id="industries" class="max-w-screen-2xl mx-auto px-6 py-12 bg-white">
+        <div class="max-w-screen-xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-8">
+                <div>
+                    <span class="px-4 py-1 text-xs font-extrabold bg-slate-100 text-slate-600 rounded-3xl px-4">INDUSTRIAS</span>
+                    <h2 class="mt-1.5 text-4xl font-extrabold tracking-tighter corporate-blue">Expertos en sectores clave de la economía panameña</h2>
+                </div>
+                <div class="mt-4 md:mt-0">
+                    <a href="#case" class="inline-flex text-sm items-center gap-x-2 font-semibold px-5 hover:text-[#0A2540]">
+                        Ver casos de éxito <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+                
+                <div class="premium-card bg-white border border-slate-200 p-5 rounded-3xl flex gap-4 items-start hover:shadow-sm">
+                    <div class="w-9 h-9 flex-shrink-0 bg-blue-100 rounded-xl flex justify-center items-center">
+                        <i class="fa-solid fa-laptop-code text-blue-600"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-extrabold">Tecnología</h4>
+                        <p class="text-xs text-slate-500 mt-1">Atracción de talento tech, retención de ingenieros y cultura de innovación.</p>
+                        <div class="mt-3 text-xs font-bold text-blue-700">48 proyectos</div>
+                    </div>
+                </div>
+                
+                <div class="premium-card bg-white border border-slate-200 p-5 rounded-3xl flex gap-4 items-start hover:shadow-sm">
+                    <div class="w-9 h-9 flex-shrink-0 bg-orange-100 rounded-xl flex justify-center items-center">
+                        <i class="fa-solid fa-hotel text-orange-600"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-extrabold">Hospitalidad y Turismo</h4>
+                        <p class="text-xs text-slate-500 mt-1">Gestión de talento estacional, capacitación en servicio y desarrollo de liderazgo.</p>
+                        <div class="mt-3 text-xs font-bold text-orange-700">67 proyectos</div>
+                    </div>
+                </div>
+                
+                <div class="premium-card bg-white border border-slate-200 p-5 rounded-3xl flex gap-4 items-start hover:shadow-sm">
+                    <div class="w-9 h-9 flex-shrink-0 bg-emerald-100 rounded-xl flex justify-center items-center">
+                        <i class="fa-solid fa-shopping-cart text-emerald-600"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-extrabold">Retail y Consumo</h4>
+                        <p class="text-xs text-slate-500 mt-1">Optimización de fuerza de ventas, programas de engagement y rotación.</p>
+                        <div class="mt-3 text-xs font-bold text-emerald-700">55 proyectos</div>
+                    </div>
+                </div>
+                
+                <div class="premium-card bg-white border border-slate-200 p-5 rounded-3xl flex gap-4 items-start hover:shadow-sm">
+                    <div class="w-9 h-9 flex-shrink-0 bg-purple-100 rounded-xl flex justify-center items-center">
+                        <i class="fa-solid fa-truck text-purple-600"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-extrabold">Logística y Transporte</h4>
+                        <p class="text-xs text-slate-500 mt-1">Gestión de turnos, seguridad laboral y desarrollo de equipos operativos.</p>
+                        <div class="mt-3 text-xs font-bold text-purple-700">39 proyectos</div>
+                    </div>
+                </div>
+                
+                <div class="premium-card bg-white border border-slate-200 p-5 rounded-3xl flex gap-4 items-start hover:shadow-sm">
+                    <div class="w-9 h-9 flex-shrink-0 bg-sky-100 rounded-xl flex justify-center items-center">
+                        <i class="fa-solid fa-university text-sky-600"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-extrabold">Servicios Financieros</h4>
+                        <p class="text-xs text-slate-500 mt-1">Cumplimiento regulatorio, retención de talento financiero y liderazgo.</p>
+                        <div class="mt-3 text-xs font-bold text-sky-700">73 proyectos</div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <!-- CASE STUDY -->
+    <section id="case" class="max-w-screen-2xl mx-auto px-6 py-14 bg-slate-50">
+        <div class="max-w-screen-xl mx-auto">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-8">
+                <div>
+                    <span class="px-4 py-[4px] bg-emerald-100 text-emerald-700 text-xs font-extrabold rounded-3xl px-4">CASO DE ÉXITO</span>
+                    <h2 class="mt-2 text-3xl font-extrabold tracking-tighter corporate-blue">TechSolutions Panama</h2>
+                    <div class="flex items-center gap-2 mt-1">
+                        <span class="text-sm font-medium text-slate-600">Tecnología • Panamá City</span>
+                        <span class="px-2 py-[1px] text-xs font-bold bg-emerald-100 text-emerald-700 rounded-xl px-3">2024-2025</span>
+                    </div>
+                </div>
+                
+                <div class="mt-4 lg:mt-0">
+                    <div class="flex items-center">
+                        <div class="px-4 py-2 bg-white border shadow-sm rounded-3xl flex items-center gap-2 text-xs font-extrabold">
+                            <div><i class="fa-solid fa-check-circle text-emerald-500"></i></div>
+                            <span>Proyecto completado con éxito</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                
+                <!-- Company Info -->
+                <div class="lg:col-span-4 bg-white p-6 rounded-3xl border border-slate-100">
+                    <div class="mb-4">
+                        <div class="flex justify-between">
+                            <div>
+                                <div class="font-extrabold text-xl">TechSolutions Panama</div>
+                                <div class="text-xs font-bold mt-1 text-emerald-600">SaaS y servicios digitales</div>
+                            </div>
+                            <div>
+                                <img src="https://picsum.photos/id/1015/50/50" class="rounded-xl w-10 h-10 object-cover ring-1 ring-offset-2 ring-offset-white ring-emerald-200" alt="Logo TechSolutions">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-3 gap-x-4 text-xs mt-6">
+                        <div>
+                            <div class="text-slate-400 text-xs font-medium">Empleados</div>
+                            <div class="font-extrabold text-xl">95</div>
+                        </div>
+                        <div>
+                            <div class="text-slate-400 text-xs font-medium">Crecimiento proyectado</div>
+                            <div class="font-extrabold text-xl">40%</div>
+                        </div>
+                        <div>
+                            <div class="text-slate-400 text-xs font-medium">Satisfacción inicial</div>
+                            <div class="font-extrabold text-xl">60%</div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4 pt-4 border-t text-xs">
+                        <div class="flex justify-between text-xs">
+                            <div class="font-bold">Retención inicial:</div> 
+                            <div class="font-extrabold">72%</div>
+                        </div>
+                        <div class="flex justify-between text-xs mt-1">
+                            <div class="font-bold">Ciclo de contratación:</div> 
+                            <div class="font-extrabold">35 días</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Challenges + Solutions -->
+                <div class="lg:col-span-5 bg-white border border-slate-100 p-6 rounded-3xl">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-4 gap-y-5">
+                        
+                        <div>
+                            <div class="text-xs font-extrabold mb-2 text-red-600 flex items-center"><i class="fa-solid fa-exclamation-circle mr-2"></i> DESAFÍOS</div>
+                            <ul class="text-xs space-y-[6px]">
+                                <li class="flex items-start"><span class="font-extrabold mr-2">•</span> <span class="text-slate-600">Alta rotación del 28% (promedio industria 17%)</span></li>
+                                <li class="flex items-start"><span class="font-extrabold mr-2">•</span> <span class="text-slate-600">Ciclo de contratación de 35 días</span></li>
+                                <li class="flex items-start"><span class="font-extrabold mr-2">•</span> <span class="text-slate-600">Satisfacción de empleados al 60%</span></li>
+                                <li class="flex items-start"><span class="font-extrabold mr-2">•</span> <span class="text-slate-600">Dificultad para atraer talento senior</span></li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <div class="text-xs font-extrabold mb-2 text-emerald-700 flex items-center"><i class="fa-solid fa-check-circle mr-2"></i> SOLUCIONES IMPLEMENTADAS</div>
+                            <ul class="text-xs space-y-[6px]">
+                                <li class="flex items-start"><span class="font-extrabold mr-2">•</span> <span class="text-slate-600">Programa de Employer Branding</span></li>
+                                <li class="flex items-start"><span class="font-extrabold mr-2">•</span> <span class="text-slate-600">Sistema de People Analytics + OKRs</span></li>
+                                <li class="flex items-start"><span class="font-extrabold mr-2">•</span> <span class="text-slate-600">Reestructuración de compensación</span></li>
+                                <li class="flex items-start"><span class="font-extrabold mr-2">•</span> <span class="text-slate-600">Programa de liderazgo + capacitación</span></li>
+                                <li class="flex items-start"><span class="font-extrabold mr-2">•</span> <span class="text-slate-600">Outsourcing parcial de RRHH</span></li>
+                            </ul>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+                <!-- Results -->
+                <div class="lg:col-span-3 bg-white border border-slate-100 rounded-3xl p-6 flex flex-col">
+                    <div class="mb-3">
+                        <span class="font-extrabold text-xs">RESULTADOS ESPERADOS (12 meses)</span>
+                    </div>
+                    
+                    <div class="space-y-[13px]">
+                        <div>
+                            <div class="flex justify-between items-baseline">
+                                <div class="text-xs font-bold">Rotación</div>
+                                <div class="flex items-center gap-1">
+                                    <span class="line-through text-xs font-medium text-slate-300">28%</span>
+                                    <span class="font-extrabold text-lg text-emerald-700">12%</span>
+                                </div>
+                            </div>
+                            <div class="h-1.5 bg-emerald-100 rounded mt-1.5 overflow-hidden"><div class="w-[43%] h-1.5 bg-emerald-600 rounded"></div></div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between items-baseline">
+                                <div class="text-xs font-bold">Ciclo de contratación</div>
+                                <div class="flex items-center gap-1">
+                                    <span class="line-through text-xs font-medium text-slate-300">35 días</span>
+                                    <span class="font-extrabold text-lg text-emerald-700">18 días</span>
+                                </div>
+                            </div>
+                            <div class="h-1.5 bg-emerald-100 rounded mt-1.5 overflow-hidden"><div class="w-[52%] h-1.5 bg-emerald-600 rounded"></div></div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between items-baseline">
+                                <div class="text-xs font-bold">Satisfacción empleados</div>
+                                <div class="flex items-center gap-1">
+                                    <span class="line-through text-xs font-medium text-slate-300">60%</span>
+                                    <span class="font-extrabold text-lg text-emerald-700">85%</span>
+                                </div>
+                            </div>
+                            <div class="h-1.5 bg-emerald-100 rounded mt-1.5 overflow-hidden"><div class="w-[85%] h-1.5 bg-emerald-600 rounded"></div></div>
+                        </div>
+                        
+                        <div class="pt-1">
+                            <div class="flex justify-between items-baseline text-xs">
+                                <div class="font-bold">Crecimiento alcanzado</div>
+                                <div><span class="font-extrabold text-lg text-emerald-700">47%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-auto pt-5">
+                        <button onclick="showCaseModal()" class="text-xs flex w-full items-center justify-center gap-x-2 font-extrabold px-4 py-2.5 rounded-2xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition-colors">
+                            <span>Ver dashboard completo</span>
+                            <i class="fa-solid fa-external-link-alt text-xs"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- KPI Dashboard Preview -->
+                <div class="lg:col-span-12 mt-2">
+                    <div class="bg-white border border-slate-100 p-6 rounded-3xl">
+                        <div class="flex items-center justify-between mb-4 px-1">
+                            <div>
+                                <span class="font-extrabold">Dashboard de KPIs • TechSolutions Panama</span>
+                            </div>
+                            <div class="text-xs px-2.5 py-1 bg-emerald-100 text-emerald-700 rounded-2xl flex items-center font-extrabold text-[10.5px]">
+                                <i class="fa-solid fa-sync-alt mr-1 text-xs"></i> 
+                                <span>Actualizado: Jun 2026</span>
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 gap-3">
+                            
+                            <div class="kpi-card p-4 border border-emerald-100 rounded-2xl bg-emerald-50">
+                                <div class="text-xs font-medium text-emerald-700">Rotación</div>
+                                <div class="flex items-baseline gap-2 mt-1">
+                                    <span class="font-extrabold text-3xl text-emerald-700">12</span>
+                                    <span class="font-bold text-xs text-emerald-700">%</span>
+                                </div>
+                                <div class="flex items-center mt-0.5">
+                                    <span class="text-xs px-1 py-[1px] bg-emerald-200 text-emerald-800 font-extrabold rounded px-2 text-[10px]">-57%</span>
+                                </div>
+                            </div>
+                            
+                            <div class="kpi-card p-4 border border-emerald-100 rounded-2xl bg-emerald-50">
+                                <div class="text-xs font-medium text-emerald-700">Tiempo de contratación</div>
+                                <div class="flex items-baseline gap-2 mt-1">
+                                    <span class="font-extrabold text-3xl text-emerald-700">18</span>
+                                    <span class="font-bold text-xs text-emerald-700">días</span>
+                                </div>
+                                <div class="flex items-center mt-0.5">
+                                    <span class="text-xs px-1 py-[1px] bg-emerald-200 text-emerald-800 font-extrabold rounded px-2 text-[10px]">-49%</span>
+                                </div>
+                            </div>
+                            
+                            <div class="kpi-card p-4 border border-emerald-100 rounded-2xl bg-emerald-50">
+                                <div class="text-xs font-medium text-emerald-700">Satisfacción empleados</div>
+                                <div class="flex items-baseline gap-2 mt-1">
+                                    <span class="font-extrabold text-3xl text-emerald-700">85</span>
+                                    <span class="font-bold text-xs text-emerald-700">%</span>
+                                </div>
+                                <div class="flex items-center mt-0.5">
+                                    <span class="text-xs px-1 py-[1px] bg-emerald-200 text-emerald-800 font-extrabold rounded px-2 text-[10px]">+42%</span>
+                                </div>
+                            </div>
+                            
+                            <div class="kpi-card p-4 border border-emerald-100 rounded-2xl bg-emerald-50">
+                                <div class="text-xs font-medium text-emerald-700">Tasa de retención</div>
+                                <div class="flex items-baseline gap-2 mt-1">
+                                    <span class="font-extrabold text-3xl text-emerald-700">88</span>
+                                    <span class="font-bold text-xs text-emerald-700">%</span>
+                                </div>
+                                <div class="flex items-center mt-0.5">
+                                    <span class="text-xs px-1 py-[1px] bg-emerald-200 text-emerald-800 font-extrabold rounded px-2 text-[10px]">+22%</span>
+                                </div>
+                            </div>
+                            
+                            <div class="kpi-card p-4 border border-emerald-100 rounded-2xl bg-emerald-50 col-span-2 sm:col-span-1 md:col-span-1">
+                                <div class="text-xs font-medium text-emerald-700">ROI del proyecto</div>
+                                <div class="flex items-baseline gap-2 mt-1">
+                                    <span class="font-extrabold text-3xl text-emerald-700">3.4x</span>
+                                </div>
+                                <div class="flex items-center mt-0.5">
+                                    <span class="text-xs font-extrabold text-emerald-800">USD 1.2M ahorro estimado</span>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- TESTIMONIALS -->
+    <section class="max-w-screen-2xl mx-auto px-6 py-14">
+        <div class="max-w-screen-xl mx-auto">
+            <div class="flex justify-between items-end mb-7">
+                <div>
+                    <span class="font-extrabold px-4 py-1 text-xs rounded-3xl bg-slate-100 px-4 text-slate-600">TESTIMONIOS</span>
+                    <h2 class="mt-1 text-3xl font-extrabold tracking-tighter corporate-blue">Lo que dicen nuestros clientes</h2>
+                </div>
+                <div class="hidden md:flex items-center gap-1 text-xs">
+                    <div class="px-3 py-1 bg-white border text-xs font-bold rounded-3xl flex items-center">4.9 / 5</div>
+                    <span class="font-medium text-sm px-2 text-slate-500">de 248 reseñas</span>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                
+                <!-- Testimonial 1 -->
+                <div class="premium-card bg-white border border-slate-200 p-6 rounded-3xl">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-amber-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    </div>
+                    <div class="italic text-slate-600 text-sm">"Strategic HR transformó nuestra capacidad de atraer y retener talento senior. En 9 meses redujimos la rotación en un 62% y nuestro equipo de liderazgo se fortaleció significativamente."</div>
+                    
+                    <div class="mt-6 flex items-center">
+                        <div>
+                            <img src="https://i.pravatar.cc/34?img=47" class="w-9 h-9 rounded-full ring-1 ring-offset-2 ring-offset-white ring-slate-200" alt="">
+                        </div>
+                        <div class="ml-3">
+                            <div class="font-extrabold text-sm">Carlos Mendoza</div>
+                            <div class="text-xs">CEO, <span class="font-semibold">Grupo Motta</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="premium-card bg-white border border-slate-200 p-6 rounded-3xl">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-amber-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                    </div>
+                    <div class="italic text-slate-600 text-sm">"El outsourcing de RRHH que implementaron nos permitió enfocarnos 100% en el negocio. Los procesos ahora son más eficientes y el equipo interno redujo su carga operativa en un 65%."</div>
+                    
+                    <div class="mt-6 flex items-center">
+                        <div>
+                            <img src="https://i.pravatar.cc/34?img=28" class="w-9 h-9 rounded-full ring-1 ring-offset-2 ring-offset-white ring-slate-200" alt="">
+                        </div>
+                        <div class="ml-3">
+                            <div class="font-extrabold text-sm">Laura Pimentel</div>
+                            <div class="text-xs">Directora de Operaciones, <span class="font-semibold">Panama Ports</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="premium-card bg-white border border-slate-200 p-6 rounded-3xl">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-amber-400"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    </div>
+                    <div class="italic text-slate-600 text-sm">"People Analytics fue el cambio de juego para nosotros. Ahora tenemos datos claros para cada decisión de talento. El equipo de Strategic HR es extremadamente profesional y entrega resultados reales."</div>
+                    
+                    <div class="mt-6 flex items-center">
+                        <div>
+                            <img src="https://i.pravatar.cc/34?img=32" class="w-9 h-9 rounded-full ring-1 ring-offset-2 ring-offset-white ring-slate-200" alt="">
+                        </div>
+                        <div class="ml-3">
+                            <div class="font-extrabold text-sm">Dr. Roberto Sánchez</div>
+                            <div class="text-xs">CHRO, <span class="font-semibold">Banco Continental</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <!-- HR INSIGHTS BLOG -->
+    <section id="blog" class="max-w-screen-2xl mx-auto px-6 py-14 bg-white">
+        <div class="max-w-screen-xl mx-auto">
+            <div class="flex flex-col md:flex-row items-end justify-between mb-8">
+                <div>
+                    <span class="px-4 py-1 text-xs font-extrabold bg-slate-100 text-slate-600 rounded-3xl px-4">HR INSIGHTS</span>
+                    <h2 class="mt-1 text-4xl font-extrabold tracking-tighter corporate-blue">Insights estratégicos para líderes de talento</h2>
+                </div>
+                <div class="mt-4 md:mt-0">
+                    <button onclick="showAllInsights()" class="px-5 py-[9px] flex items-center text-sm font-extrabold px-6 border border-slate-300 rounded-3xl hover:bg-slate-50">
+                        Ver todos los artículos <i class="fa-solid ml-2 fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                
+                <!-- Blog post 1 -->
+                <div onclick="showBlogModal(0)" class="hr-insight-card cursor-pointer bg-white border border-slate-100 rounded-3xl overflow-hidden hover:border-[#0A2540]/20">
+                    <div class="h-[138px]">
+                        <img src="https://picsum.photos/id/1016/600/138" class="w-full h-full object-cover" alt="El futuro del trabajo en Panamá">
+                    </div>
+                    <div class="p-5">
+                        <div class="flex justify-between text-xs">
+                            <span class="font-bold text-[#0A2540]">Tendencias 2026</span>
+                            <span class="text-slate-400 font-medium">15 ene 2026</span>
+                        </div>
+                        <h3 class="font-extrabold text-lg leading-tight mt-2">El futuro del trabajo en Panamá: 5 tendencias que definirán el 2026</h3>
+                        <p class="text-sm text-slate-600 mt-3 line-clamp-2">Descubra cómo las empresas panameñas están adaptando sus estrategias de talento ante la IA y el trabajo híbrido.</p>
+                        
+                        <div class="mt-5 flex items-center">
+                            <div class="text-xs"><span class="font-extrabold">Dr. Juan Torres</span> <span class="text-slate-400">• 12 min</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Blog post 2 -->
+                <div onclick="showBlogModal(1)" class="hr-insight-card cursor-pointer bg-white border border-slate-100 rounded-3xl overflow-hidden hover:border-[#0A2540]/20">
+                    <div class="h-[138px]">
+                        <img src="https://picsum.photos/id/1005/600/138" class="w-full h-full object-cover" alt="People Analytics">
+                    </div>
+                    <div class="p-5">
+                        <div class="flex justify-between text-xs">
+                            <span class="font-bold text-[#0A2540]">People Analytics</span>
+                            <span class="text-slate-400 font-medium">08 ene 2026</span>
+                        </div>
+                        <h3 class="font-extrabold text-lg leading-tight mt-2">Cómo usar People Analytics para reducir la rotación en un 40%</h3>
+                        <p class="text-sm text-slate-600 mt-3 line-clamp-2">Casos reales y métricas clave para implementar análisis predictivo en la gestión de talento.</p>
+                        
+                        <div class="mt-5 flex items-center">
+                            <div class="text-xs"><span class="font-extrabold">Ana Belén Ruiz</span> <span class="text-slate-400">• 9 min</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Blog post 3 -->
+                <div onclick="showBlogModal(2)" class="hr-insight-card cursor-pointer bg-white border border-slate-100 rounded-3xl overflow-hidden hover:border-[#0A2540]/20">
+                    <div class="h-[138px]">
+                        <img src="https://picsum.photos/id/160/600/138" class="w-full h-full object-cover" alt="Compensación y beneficios">
+                    </div>
+                    <div class="p-5">
+                        <div class="flex justify-between text-xs">
+                            <span class="font-bold text-[#0A2540]">Compensación</span>
+                            <span class="text-slate-400 font-medium">02 ene 2026</span>
+                        </div>
+                        <h3 class="font-extrabold text-lg leading-tight mt-2">El impacto de los beneficios flexibles en la atracción de talento millennial</h3>
+                        <p class="text-sm text-slate-600 mt-3 line-clamp-2">Estudio exclusivo realizado en Panamá revela las expectativas de la nueva generación de profesionales.</p>
+                        
+                        <div class="mt-5 flex items-center">
+                            <div class="text-xs"><span class="font-extrabold">Ricardo López</span> <span class="text-slate-400">• 14 min</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <!-- CONTACT -->
+    <section id="contact" class="max-w-screen-2xl mx-auto px-6 py-16 bg-[#0A2540]">
+        <div class="max-w-screen-xl mx-auto">
+            <div class="grid lg:grid-cols-12 gap-x-8 gap-y-9">
+                
+                <!-- Contact info -->
+                <div class="lg:col-span-5 text-white">
+                    <div>
+                        <span class="font-extrabold text-xs tracking-wider bg-white/20 text-white px-4 py-1 rounded-3xl px-4">CONTACTO</span>
+                        <h2 class="mt-5 text-white text-4xl font-extrabold tracking-tighter">Hablemos sobre sus necesidades de talento.</h2>
+                        <p class="text-white/70 mt-3">Nuestro equipo de consultores senior está listo para ayudarle a diseñar la estrategia de RRHH que su organización necesita.</p>
+                    </div>
+                    
+                    <div class="mt-9 space-y-5">
+                        <div class="flex items-start">
+                            <div class="w-9">
+                                <i class="fa-solid fa-map-marker-alt text-xl text-white/60"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold">Oficina Principal</div>
+                                <div class="text-sm text-white/75">Torre Global Bank, Piso 18<br>Av. Balboa, Ciudad de Panamá, Panamá</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-9">
+                                <i class="fa-solid fa-phone text-xl text-white/60"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold">+507 303-4480</div>
+                                <div class="text-sm text-white/75">Lunes a viernes 8:00 am - 6:00 pm</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-9">
+                                <i class="fa-solid fa-envelope text-xl text-white/60"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="4f2c20213b2e2c3b200f3c3b3d2e3b2a28262c273d613f2e">[email&#160;protected]</a></div>
+                                <div class="text-sm text-white/75">Respuesta en menos de 4 horas</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 flex items-center gap-x-3">
+                        <a href="https://wa.me/5073034480?text=Hola%2C%20me%20interesa%20conocer%20más%20sobre%20los%20servicios%20de%20Strategic%20HR%20Consulting%20Group." target="_blank"
+                           class="px-5 flex items-center justify-center gap-2 py-3 bg-emerald-500 hover:bg-emerald-600 transition-colors text-white text-sm rounded-2xl font-extrabold w-fit">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span class="font-extrabold">WhatsApp</span>
+                        </a>
+                        
+                        <button onclick="showConsultationModal()" class="px-5 flex items-center justify-center gap-2 py-3 text-sm rounded-2xl font-extrabold w-fit bg-white text-[#0A2540]">
+                            <span>Solicitar llamada</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white rounded-3xl p-7 shadow-xl">
+                        <div class="mb-5">
+                            <h3 class="font-extrabold text-xl">Solicite una consulta ejecutiva</h3>
+                            <p class="text-sm text-slate-600">Complete el formulario y un consultor senior le contactará en menos de 24 horas.</p>
+                        </div>
+                        
+                        <form id="contact-form" onsubmit="submitContactForm(event)">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="text-xs font-extrabold text-slate-600 px-1">Nombre completo</label>
+                                    <input type="text" id="name" required class="border border-slate-200 focus:border-[#0A2540] px-4 py-[9.5px] text-sm w-full rounded-2xl mt-1" placeholder="María González">
+                                </div>
+                                <div>
+                                    <label class="text-xs font-extrabold text-slate-600 px-1">Empresa</label>
+                                    <input type="text" id="company" required class="border border-slate-200 focus:border-[#0A2540] px-4 py-[9.5px] text-sm w-full rounded-2xl mt-1" placeholder="Nombre de su empresa">
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                                <div>
+                                    <label class="text-xs font-extrabold text-slate-600 px-1">Correo electrónico</label>
+                                    <input type="email" id="email" required class="border border-slate-200 focus:border-[#0A2540] px-4 py-[9.5px] text-sm w-full rounded-2xl mt-1" placeholder="correo@empresa.com">
+                                </div>
+                                <div>
+                                    <label class="text-xs font-extrabold text-slate-600 px-1">Teléfono</label>
+                                    <input type="tel" id="phone" class="border border-slate-200 focus:border-[#0A2540] px-4 py-[9.5px] text-sm w-full rounded-2xl mt-1" placeholder="+507 6000-0000">
+                                </div>
+                            </div>
+                            
+                            <div class="mt-4">
+                                <label class="text-xs font-extrabold text-slate-600 px-1">Servicio de interés</label>
+                                <select id="service" class="border border-slate-200 focus:border-[#0A2540] px-4 py-[10px] text-sm w-full rounded-2xl mt-1">
+                                    <option value="">Seleccione un servicio</option>
+                                    <option value="Reclutamiento y Selección">Reclutamiento y Selección</option>
+                                    <option value="HR Outsourcing">HR Outsourcing</option>
+                                    <option value="Compensación y Beneficios">Compensación y Beneficios</option>
+                                    <option value="Aprendizaje y Desarrollo">Aprendizaje y Desarrollo</option>
+                                    <option value="Gestión del Desempeño">Gestión del Desempeño</option>
+                                    <option value="People Analytics">People Analytics</option>
+                                    <option value="Desarrollo Organizacional">Desarrollo Organizacional</option>
+                                    <option value="Otro">Otro / Consulta general</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mt-4">
+                                <label class="text-xs font-extrabold text-slate-600 px-1">Mensaje o necesidades específicas</label>
+                                <textarea id="message" rows="3" class="border border-slate-200 focus:border-[#0A2540] px-4 py-[9.5px] text-sm w-full rounded-2xl mt-1" placeholder="Describa brevemente los desafíos de su organización..."></textarea>
+                            </div>
+                            
+                            <div class="mt-5">
+                                <button type="submit" class="w-full py-[13px] flex justify-center items-center px-6 bg-[#0A2540] hover:bg-[#0F2744] transition-all text-white font-extrabold text-sm rounded-3xl">
+                                    Enviar solicitud de consulta
+                                </button>
+                            </div>
+                            
+                            <div class="flex justify-center mt-2">
+                                <div class="text-center text-[10px] text-slate-400 font-medium">Sus datos están protegidos según nuestra política de privacidad.</div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="max-w-screen-2xl mx-auto px-6 pt-9 pb-7 bg-white border-t">
+        <div class="max-w-screen-xl mx-auto">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-y-8">
+                
+                <div class="col-span-2 md:col-span-2">
+                    <div class="flex items-center">
+                        <div class="flex items-center justify-center w-8 h-8 bg-[#0A2540] rounded-xl">
+                            <span class="text-white text-xl font-extrabold tracking-tighter">SH</span>
+                        </div>
+                        <span class="font-extrabold text-xl ml-2 tracking-tighter">STRATEGIC HR</span>
+                    </div>
+                    <div class="text-xs mt-3 text-slate-500 max-w-[220px]">Transformando el talento en resultados sostenibles desde 2011.</div>
+                    
+                    <div class="mt-6 flex items-center gap-x-4 text-lg">
+                        <a href="#" class="text-slate-400 hover:text-slate-700"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-slate-700"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-slate-700"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="font-extrabold text-xs tracking-wider mb-3">EMPRESA</div>
+                    <div class="flex flex-col gap-y-1.5 text-sm">
+                        <a href="#about" class="text-slate-600 hover:text-[#0A2540]">Sobre nosotros</a>
+                        <a href="#services" class="text-slate-600 hover:text-[#0A2540]">Servicios</a>
+                        <a href="#case" class="text-slate-600 hover:text-[#0A2540]">Casos de éxito</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="font-extrabold text-xs tracking-wider mb-3">RECURSOS</div>
+                    <div class="flex flex-col gap-y-1.5 text-sm">
+                        <a href="#blog" class="text-slate-600 hover:text-[#0A2540]">HR Insights</a>
+                        <a href="#" class="text-slate-600 hover:text-[#0A2540]">Whitepapers</a>
+                        <a href="#" class="text-slate-600 hover:text-[#0A2540]">Webinars</a>
+                        <a href="#" class="text-slate-600 hover:text-[#0A2540]">Centro de conocimiento</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="font-extrabold text-xs tracking-wider mb-3">LEGAL</div>
+                    <div class="flex flex-col gap-y-1.5 text-sm">
+                        <a href="#" class="text-slate-600 hover:text-[#0A2540]">Política de privacidad</a>
+                        <a href="#" class="text-slate-600 hover:text-[#0A2540]">Términos de servicio</a>
+                        <a href="#" class="text-slate-600 hover:text-[#0A2540]">Aviso de cookies</a>
+                    </div>
+                    
+                    <div class="mt-7 text-xs text-slate-500">
+                        © 2026 Strategic HR Consulting Group.<br>
+                        Panamá, República de Panamá.
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/5073034480?text=Hola%2C%20me%20interesa%20conocer%20más%20sobre%20los%20servicios%20de%20Strategic%20HR%20Consulting%20Group." target="_blank"
+       class="fixed bottom-5 right-5 flex items-center justify-center w-14 h-14 bg-emerald-500 hover:bg-emerald-600 transition-all shadow-2xl text-white rounded-3xl z-50">
+        <i class="fa-brands fa-whatsapp text-[32px]"></i>
+    </a>
+    
+    <!-- Service Modal -->
+    <div id="service-modal" onclick="if (event.target.id === 'service-modal') hideServiceModal()" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-end lg:items-center justify-center z-[70]">
+        <div onclick="event.stopImmediatePropagation()" class="bg-white w-full lg:w-[520px] lg:mx-auto lg:rounded-3xl lg:mt-0 rounded-t-3xl p-7 shadow-2xl max-h-[85vh] overflow-auto">
+            <div class="flex justify-between items-center mb-4">
+                <div id="modal-service-icon" class="w-10 h-10 flex items-center justify-center rounded-2xl"></div>
+                <button onclick="hideServiceModal()" class="px-3 py-1 text-2xl leading-none text-slate-300 hover:text-slate-500">&times;</button>
+            </div>
+            
+            <h2 id="modal-service-title" class="font-extrabold text-2xl"></h2>
+            <div id="modal-service-tag" class="mt-1 text-xs font-bold"></div>
+            
+            <div class="mt-4 text-sm" id="modal-service-desc"></div>
+            
+            <div class="mt-5 border-t pt-4">
+                <div class="font-extrabold text-xs mb-3">¿Qué incluye?</div>
+                <div id="modal-service-includes" class="grid grid-cols-1 gap-2 text-xs"></div>
+            </div>
+            
+            <div class="mt-6">
+                <button onclick="hideServiceModal(); showConsultationModal()" 
+                        class="w-full py-[12px] text-sm flex justify-center items-center gap-x-2 font-extrabold px-6 bg-[#0A2540] hover:bg-[#0F2744] text-white rounded-3xl transition-colors">
+                    <span>Solicitar propuesta para este servicio</span>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Case Study Full Modal -->
+    <div id="case-modal" onclick="if (event.target.id === 'case-modal') hideCaseModal()" class="hidden fixed inset-0 bg-black bg-opacity-50 z-[70] flex items-end lg:items-center justify-center">
+        <div onclick="event.stopImmediatePropagation()" class="bg-white w-full lg:w-[800px] lg:mx-auto lg:rounded-3xl rounded-t-3xl p-7 max-h-[92vh] overflow-auto">
+            
+            <div class="flex items-start justify-between">
+                <div>
+                    <span class="font-extrabold text-xs px-3 py-1 bg-emerald-100 text-emerald-700 rounded-xl">CASO COMPLETO</span>
+                    <h3 class="font-extrabold text-[1.65rem] mt-1">TechSolutions Panama: Transformación de Talento</h3>
+                </div>
+                <button onclick="hideCaseModal()" class="px-3 py-1 text-xl text-slate-300 hover:text-slate-500">&times;</button>
+            </div>
+            
+            <div class="flex flex-wrap gap-2 mt-3">
+                <div class="px-3 text-xs font-bold bg-white border py-[2px] px-2.5 rounded-xl text-slate-700">95 empleados</div>
+                <div class="px-3 text-xs font-bold bg-white border py-[2px] px-2.5 rounded-xl text-slate-700">Sector tecnología</div>
+                <div class="px-3 text-xs font-bold bg-white border py-[2px] px-2.5 rounded-xl text-slate-700">Duración: 14 meses</div>
+            </div>
+            
+            <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-5">
+                
+                <div>
+                    <div class="text-xs font-extrabold text-red-600">DESAFÍOS INICIALES</div>
+                    <div class="mt-3 space-y-2 text-xs">
+                        <div class="flex items-start gap-x-2"><i class="fa-solid fa-arrow-down mt-0.5 text-red-400"></i> <span class="text-xs text-slate-600">Rotación 28% (promedio 17%)</span></div>
+                        <div class="flex items-start gap-x-2"><i class="fa-solid fa-arrow-down mt-0.5 text-red-400"></i> <span class="text-xs text-slate-600">Ciclo contratación: 35 días</span></div>
+                        <div class="flex items-start gap-x-2"><i class="fa-solid fa-arrow-down mt-0.5 text-red-400"></i> <span class="text-xs text-slate-600">Satisfacción: 60%</span></div>
+                        <div class="flex items-start gap-x-2"><i class="fa-solid fa-arrow-down mt-0.5 text-red-400"></i> <span class="text-xs text-slate-600">Dificultad para atraer perfiles senior</span></div>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="text-xs font-extrabold text-emerald-700">SOLUCIONES</div>
+                    <div class="mt-3 text-xs">
+                        <ul class="space-y-[7px]">
+                            <li class="flex gap-x-2 items-start"><span class="font-extrabold">•</span> <span>Employer branding + programa de referidos</span></li>
+                            <li class="flex gap-x-2 items-start"><span class="font-extrabold">•</span> <span>Implementación completa de People Analytics</span></li>
+                            <li class="flex gap-x-2 items-start"><span class="font-extrabold">•</span> <span>Rediseño de compensación variable</span></li>
+                            <li class="flex gap-x-2 items-start"><span class="font-extrabold">•</span> <span>Programa de liderazgo y coaching</span></li>
+                            <li class="flex gap-x-2 items-start"><span class="font-extrabold">•</span> <span>Outsourcing parcial de reclutamiento</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="text-xs font-extrabold text-emerald-700">RESULTADOS FINALES</div>
+                    <div class="mt-3 text-xs">
+                        <div class="space-y-4">
+                            <div class="flex justify-between"><div class="text-xs font-semibold">Rotación:</div> <div><span class="font-extrabold">12%</span> <span class="text-xs text-emerald-600">(-57%)</span></div></div>
+                            <div class="flex justify-between"><div class="text-xs font-semibold">Ciclo de contratación:</div> <div><span class="font-extrabold">18 días</span> <span class="text-xs text-emerald-600">(-49%)</span></div></div>
+                            <div class="flex justify-between"><div class="text-xs font-semibold">Satisfacción empleados:</div> <div><span class="font-extrabold">85%</span> <span class="text-xs text-emerald-600">(+42%)</span></div></div>
+                            <div class="flex justify-between"><div class="text-xs font-semibold">Retención de talento clave:</div> <div><span class="font-extrabold">94%</span></div></div>
+                            <div class="flex justify-between"><div class="text-xs font-semibold">ROI:</div> <div><span class="font-extrabold">3.4x</span></div></div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <!-- Full KPI Dashboard in modal -->
+            <div class="mt-7">
+                <div class="font-extrabold text-sm mb-3 px-1">Dashboard de KPIs (Actualizado Jun 2026)</div>
+                
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+                    <div class="p-3 border border-emerald-100 rounded-2xl bg-emerald-50">
+                        <div class="text-xs font-bold text-emerald-700">Rotación</div>
+                        <div class="flex items-end"><span class="font-extrabold text-[1.8rem]">12</span><span class="font-semibold text-xs ml-1 text-emerald-600">%</span></div>
+                        <div class="text-emerald-600 text-xs font-bold">-16pp vs objetivo</div>
+                    </div>
+                    
+                    <div class="p-3 border border-emerald-100 rounded-2xl bg-emerald-50">
+                        <div class="text-xs font-bold text-emerald-700">Tiempo contratación</div>
+                        <div class="flex items-end"><span class="font-extrabold text-[1.8rem]">18</span><span class="font-semibold text-xs ml-1 text-emerald-600">días</span></div>
+                        <div class="text-emerald-600 text-xs font-bold">Promedio industria: 27d</div>
+                    </div>
+                    
+                    <div class="p-3 border border-emerald-100 rounded-2xl bg-emerald-50">
+                        <div class="text-xs font-bold text-emerald-700">Satisfacción (eNPS)</div>
+                        <div class="flex items-end"><span class="font-extrabold text-[1.8rem]">85</span><span class="font-semibold text-xs ml-1 text-emerald-600">%</span></div>
+                        <div class="text-emerald-600 text-xs font-bold">+25pts</div>
+                    </div>
+                    
+                    <div class="p-3 border border-emerald-100 rounded-2xl bg-emerald-50">
+                        <div class="text-xs font-bold text-emerald-700">Engagement</div>
+                        <div class="flex items-end"><span class="font-extrabold text-[1.8rem]">79</span><span class="font-semibold text-xs ml-1 text-emerald-600">%</span></div>
+                        <div class="text-emerald-600 text-xs font-bold">+19pts</div>
+                    </div>
+                    
+                    <div class="p-3 border border-emerald-100 rounded-2xl bg-emerald-50">
+                        <div class="text-xs font-bold text-emerald-700">Ahorro estimado</div>
+                        <div class="flex items-end"><span class="font-extrabold text-[1.8rem]">1.2M</span></div>
+                        <div class="text-emerald-600 text-xs font-bold">USD en 12 meses</div>
+                    </div>
+                </div>
+                
+                <!-- Mini chart -->
+                <div class="mt-5 px-1">
+                    <div class="flex justify-between items-center mb-2">
+                        <div class="text-xs font-extrabold">Evolución de rotación</div>
+                    </div>
+                    <canvas id="kpi-chart" width="400" height="120" class="w-full"></canvas>
+                </div>
+            </div>
+            
+            <div class="mt-6 flex justify-between items-center border-t pt-5">
+                <div class="text-xs">
+                    <span class="font-extrabold">Cliente:</span> <span class="font-medium">Ricardo Castillo, CEO</span>
+                </div>
+                <div>
+                    <button onclick="hideCaseModal(); showConsultationModal()" class="px-6 text-sm py-2 flex items-center font-extrabold gap-2 text-white bg-[#0A2540] rounded-3xl px-5 text-xs">
+                        <span>Replicar este caso</span>
+                    </button>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+    
+    <!-- Consultation Modal -->
+    <div id="consultation-modal" onclick="if (event.target.id === 'consultation-modal') hideConsultationModal()" class="hidden fixed inset-0 bg-black bg-opacity-60 flex items-end lg:items-center justify-center z-[70]">
+        <div onclick="event.stopImmediatePropagation()" class="bg-white w-full lg:max-w-[480px] lg:mx-auto lg:rounded-3xl rounded-t-3xl p-6 lg:p-7">
+            <div class="flex items-center justify-between">
+                <div>
+                    <span class="font-extrabold">Consulta ejecutiva</span>
+                    <div class="font-extrabold text-xl">Agende su reunión</div>
+                </div>
+                <button onclick="hideConsultationModal()" class="text-3xl leading-none text-slate-300 hover:text-slate-400">&times;</button>
+            </div>
+            
+            <div class="mt-4">
+                <div class="text-xs mb-3 font-extrabold text-slate-500">Seleccione una fecha y hora conveniente:</div>
+                
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="border border-slate-200 px-3 py-[10px] rounded-2xl text-sm">
+                        <div class="text-xs font-medium">Próxima disponibilidad:</div>
+                        <div class="mt-1">
+                            <div class="font-extrabold">27 de junio 2026</div>
+                            <div class="flex gap-x-2 mt-1">
+                                <div class="px-3 py-[2px] text-xs font-extrabold bg-emerald-100 text-emerald-600 rounded-xl px-2.5">9:00</div>
+                                <div class="px-3 py-[2px] text-xs font-extrabold bg-emerald-100 text-emerald-600 rounded-xl px-2.5">10:30</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="border border-slate-200 px-3 py-[10px] rounded-2xl text-sm">
+                        <div class="text-xs font-medium">Otras fechas:</div>
+                        <div class="mt-1 text-xs">
+                            <div class="flex items-center justify-between text-xs">
+                                <span class="font-extrabold">30 jun</span> <span class="px-2 py-0.5 text-xs font-bold bg-emerald-50 text-emerald-700 rounded">14:00</span>
+                            </div>
+                            <div class="flex items-center justify-between text-xs mt-1">
+                                <span class="font-extrabold">02 jul</span> <span class="px-2 py-0.5 text-xs font-bold bg-emerald-50 text-emerald-700 rounded">10:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-5">
+                    <form id="consultation-form" onsubmit="submitConsultationForm(event)">
+                        <div class="grid grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-600 mb-1">Nombre</label>
+                                <input type="text" required class="px-4 py-2 border text-sm border-slate-200 w-full rounded-2xl" placeholder="Su nombre">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-600 mb-1">Empresa</label>
+                                <input type="text" required class="px-4 py-2 border text-sm border-slate-200 w-full rounded-2xl" placeholder="Empresa">
+                            </div>
+                        </div>
+                        
+                        <div class="mt-3 grid grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-600 mb-1">Email corporativo</label>
+                                <input type="email" required class="px-4 py-2 border text-sm border-slate-200 w-full rounded-2xl" placeholder="email@empresa.com">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-extrabold text-slate-600 mb-1">Teléfono</label>
+                                <input type="tel" class="px-4 py-2 border text-sm border-slate-200 w-full rounded-2xl" placeholder="+507 ...">
+                            </div>
+                        </div>
+                        
+                        <div class="mt-4">
+                            <label class="block text-xs font-extrabold text-slate-600 mb-1">Tema de interés</label>
+                            <select class="px-4 py-2 border text-sm border-slate-200 w-full rounded-2xl">
+                                <option>Diagnóstico de RRHH</option>
+                                <option>Reclutamiento ejecutivo</option>
+                                <option>Outsourcing de RRHH</option>
+                                <option>People Analytics y KPIs</option>
+                                <option>Transformación organizacional</option>
+                                <option>Otro</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mt-5">
+                            <button type="submit" class="font-extrabold text-sm px-5 py-[11px] w-full flex justify-center bg-[#0A2540] hover:bg-[#0F2744] text-white transition-colors rounded-3xl">
+                                Confirmar cita
+                            </button>
+                            <div class="text-center text-xs mt-3 text-slate-400">Su información es confidencial. Un consultor senior le contactará para confirmar.</div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Tailwind script
+        function initializeTailwind() {
+            document.documentElement.style.setProperty('--primary-blue', '#0A2540');
+            
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        fontFamily: {
+                            'sans': ['Inter', 'system-ui', 'sans-serif']
+                        }
+                    }
+                }
+            };
+        }
+        
+        // Navbar scroll effect
+        function initNavbar() {
+            const navbar = document.getElementById('navbar');
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 20) {
+                    navbar.classList.add('nav-scrolled');
+                } else {
+                    navbar.classList.remove('nav-scrolled');
+                }
+            });
+            
+            // Mobile menu
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileBtn.addEventListener('click', () => {
+                if (mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.remove('hidden');
+                    mobileBtn.innerHTML = '<i class="fa-solid fa-times text-xl"></i>';
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    mobileBtn.innerHTML = '<i class="fa-solid fa-bars text-xl"></i>';
+                }
+            });
+            
+            // Close mobile menu on link click
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    mobileBtn.innerHTML = '<i class="fa-solid fa-bars text-xl"></i>';
+                });
+            });
+            
+            // Active nav link highlight on scroll
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+            const sections = ['home', 'about', 'services', 'industries', 'case', 'blog', 'contact'];
+            
+            window.addEventListener('scroll', () => {
+                let current = '';
+                
+                sections.forEach(sectionId => {
+                    const section = document.getElementById(sectionId);
+                    if (!section) return;
+                    
+                    const sectionTop = section.getBoundingClientRect().top;
+                    
+                    if (sectionTop <= 180) {
+                        current = sectionId;
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('nav-active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('nav-active');
+                    }
+                });
+            });
+        }
+        
+        // Animated statistics
+        function animateStats() {
+            const stats = [
+                { id: 'stat-years', target: 15, suffix: '' },
+                { id: 'stat-clients', target: 250, suffix: '' },
+                { id: 'stat-positions', target: 5800, suffix: '' },
+                { id: 'stat-productivity', target: 34, suffix: '%' }
+            ];
+            
+            stats.forEach(stat => {
+                const element = document.getElementById(stat.id);
+                if (!element) return;
+                
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            animateCounter(element, 0, stat.target, 1400, stat.suffix);
+                            observer.disconnect();
+                        }
+                    });
+                }, { threshold: 0.7 });
+                
+                observer.observe(element);
+            });
+        }
+        
+        function animateCounter(element, start, end, duration, suffix = '') {
+            let startTimestamp = null;
+            const step = (timestamp) => {
+                if (!startTimestamp) startTimestamp = timestamp;
+                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                const value = Math.floor(progress * (end - start) + start);
+                
+                element.textContent = value.toLocaleString();
+                
+                if (progress < 1) {
+                    window.requestAnimationFrame(step);
+                } else {
+                    element.textContent = end.toLocaleString() + suffix;
+                }
+            };
+            window.requestAnimationFrame(step);
+        }
+        
+        // Service modals data
+        const servicesData = [
+            {
+                title: "Reclutamiento y Selección",
+                tag: "Core",
+                iconClass: "bg-blue-100 text-blue-700",
+                icon: `<i class="fa-solid fa-search fa-xl"></i>`,
+                desc: "Nuestra solución integral de reclutamiento y selección combina técnicas avanzadas de sourcing, evaluación psicométrica y procesos de entrevista estructurados para garantizar que cada contratación sea la correcta.",
+                includes: [
+                    "Headhunting ejecutivo",
+                    "Assessment centers y pruebas psicométricas",
+                    "Employer branding integrado",
+                    "Sourcing multicanal",
+                    "Entrevistas estructuradas y paneles",
+                    "Garantía de reemplazo de 6 meses"
+                ]
+            },
+            {
+                title: "HR Outsourcing",
+                tag: "Outsourcing",
+                iconClass: "bg-emerald-100 text-emerald-700",
+                icon: `<i class="fa-solid fa-handshake fa-xl"></i>`,
+                desc: "Delegue la gestión completa o parcial de su área de RRHH a nuestro equipo experto. Ofrecemos modelos flexibles que se adaptan al tamaño y necesidades específicas de su empresa.",
+                includes: [
+                    "Administración de nómina",
+                    "Gestión de beneficios y compensación",
+                    "Reclutamiento y onboarding",
+                    "Gestión de relaciones laborales",
+                    "Reportes ejecutivos mensuales",
+                    "Soporte 24/7 para empleados"
+                ]
+            },
+            {
+                title: "Compensación y Beneficios",
+                tag: "Estratégico",
+                iconClass: "bg-violet-100 text-violet-700",
+                icon: `<i class="fa-solid fa-wallet fa-xl"></i>`,
+                desc: "Diseñamos paquetes de compensación competitivos y equitativos alineados con su estrategia de negocio. Incluye benchmarking regional e internacional.",
+                includes: [
+                    "Estudios salariales y benchmarking",
+                    "Diseño de planes de incentivos",
+                    "Programas de retención de talento clave",
+                    "Evaluación de equidad interna",
+                    "Beneficios flexibles y wellbeing",
+                    "Modelos de compensación total"
+                ]
+            },
+            {
+                title: "Aprendizaje y Desarrollo",
+                tag: "Desarrollo",
+                iconClass: "bg-amber-100 text-amber-700",
+                icon: `<i class="fa-solid fa-graduation-cap fa-xl"></i>`,
+                desc: "Creamos programas de capacitación y desarrollo a medida que impulsan las capacidades de su organización y preparan a sus líderes para los desafíos del futuro.",
+                includes: [
+                    "Diagnóstico de necesidades de capacitación",
+                    "Academias corporativas",
+                    "Programas de liderazgo",
+                    "E-learning y blended learning",
+                    "Coaching ejecutivo",
+                    "Medición de impacto y ROI"
+                ]
+            },
+            {
+                title: "Gestión del Desempeño",
+                tag: "Gestión",
+                iconClass: "bg-rose-100 text-rose-700",
+                icon: `<i class="fa-solid fa-chart-bar fa-xl"></i>`,
+                desc: "Implementamos sistemas modernos de gestión del desempeño que alinean los objetivos individuales con la estrategia organizacional y fomentan una cultura de feedback continuo.",
+                includes: [
+                    "Diseño de sistemas de OKRs y KPIs",
+                    "Plataformas de evaluación 360°",
+                    "Programas de feedback continuo",
+                    "Planes de desarrollo individual",
+                    "Calibración de talento",
+                    "Integración con compensación"
+                ]
+            },
+            {
+                title: "People Analytics",
+                tag: "Analytics",
+                iconClass: "bg-teal-100 text-teal-700",
+                icon: `<i class="fa-solid fa-chart-line fa-xl"></i>`,
+                desc: "Transformamos datos en decisiones estratégicas. Nuestros dashboards y modelos predictivos permiten anticipar tendencias y optimizar la gestión del talento.",
+                includes: [
+                    "Implementación de dashboards ejecutivos",
+                    "Modelos predictivos de rotación",
+                    "Análisis de engagement y clima",
+                    "Predicción de necesidades de talento",
+                    "Reportes de diversidad e inclusión",
+                    "Integración con sistemas existentes"
+                ]
+            },
+            {
+                title: "Desarrollo Organizacional",
+                tag: "Estratégico",
+                iconClass: "bg-indigo-100 text-indigo-700",
+                icon: `<i class="fa-solid fa-sitemap fa-xl"></i>`,
+                desc: "Acompañamos a las organizaciones en procesos de transformación, reestructuración y cambio cultural con metodologías probadas y resultados medibles.",
+                includes: [
+                    "Diagnóstico de cultura organizacional",
+                    "Diseño de estructuras y roles",
+                    "Gestión del cambio",
+                    "Programas de diversidad e inclusión",
+                    "Alineación de valores y propósito",
+                    "Evaluación y rediseño de procesos"
+                ]
+            }
+        ];
+        
+        function showServiceModal(index) {
+            const modal = document.getElementById('service-modal');
+            const service = servicesData[index];
+            
+            // Icon
+            document.getElementById('modal-service-icon').innerHTML = service.icon;
+            document.getElementById('modal-service-icon').className = `w-10 h-10 flex items-center justify-center rounded-2xl ${service.iconClass}`;
+            
+            // Title & Tag
+            document.getElementById('modal-service-title').innerHTML = service.title;
+            document.getElementById('modal-service-tag').innerHTML = `<span class="px-3 py-1 text-xs font-extrabold bg-slate-100 text-slate-700 rounded-3xl">${service.tag}</span>`;
+            
+            // Desc
+            document.getElementById('modal-service-desc').innerHTML = `<p class="leading-relaxed">${service.desc}</p>`;
+            
+            // Includes
+            let includesHTML = '';
+            service.includes.forEach(item => {
+                includesHTML += `<div class="flex items-center text-xs gap-2 px-3 py-[5px]"><i class="fa-solid fa-check text-emerald-500"></i> <span>${item}</span></div>`;
+            });
+            document.getElementById('modal-service-includes').innerHTML = includesHTML;
+            
+            modal.style.display = 'flex';
+        }
+        
+        function hideServiceModal() {
+            document.getElementById('service-modal').style.display = 'none';
+        }
+        
+        // Case modal
+        let kpiChartInstance = null;
+        
+        function showCaseModal() {
+            const modal = document.getElementById('case-modal');
+            modal.style.display = 'flex';
+            
+            // Initialize chart after modal is visible
+            setTimeout(() => {
+                initKPIChart();
+            }, 400);
+        }
+        
+        function hideCaseModal() {
+            const modal = document.getElementById('case-modal');
+            modal.style.display = 'none';
+            
+            // Destroy chart
+            if (kpiChartInstance) {
+                kpiChartInstance.destroy();
+                kpiChartInstance = null;
+            }
+        }
+        
+        function initKPIChart() {
+            const canvas = document.getElementById('kpi-chart');
+            if (!canvas) return;
+            
+            // Destroy previous instance if exists
+            if (kpiChartInstance) {
+                kpiChartInstance.destroy();
+            }
+            
+            const ctx = canvas.getContext('2d');
+            
+            kpiChartInstance = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: ['Ene 25', 'Feb 25', 'Mar 25', 'Abr 25', 'May 25', 'Jun 25', 'Jul 25', 'Ago 25', 'Sep 25', 'Oct 25', 'Nov 25', 'Dic 25', 'Ene 26', 'Feb 26', 'Mar 26', 'Abr 26', 'May 26', 'Jun 26'],
+                    datasets: [{
+                        label: 'Rotación (%)',
+                        data: [28, 27, 25, 24, 21, 20, 18, 17, 16, 15, 14, 13, 13, 12.5, 12, 12, 12, 12],
+                        borderColor: '#10b981',
+                        borderWidth: 3,
+                        tension: 0.35,
+                        fill: false,
+                        pointRadius: 0,
+                        pointHoverRadius: 4
+                    }, {
+                        label: 'Objetivo',
+                        data: [25, 25, 24, 23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 13, 13, 13, 13],
+                        borderColor: '#64748b',
+                        borderWidth: 2,
+                        borderDash: [3, 2],
+                        tension: 0.1,
+                        fill: false,
+                        pointRadius: 0
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: true,
+                            position: 'top',
+                            align: 'end',
+                            labels: {
+                                boxWidth: 12,
+                                usePointStyle: true,
+                                padding: 12,
+                                font: {
+                                    size: 10
+                                }
+                            }
+                        },
+                        tooltip: {
+                            mode: 'index',
+                            intersect: false
+                        }
+                    },
+                    scales: {
+                        x: {
+                            grid: {
+                                color: '#f1e7e7',
+                                tickLength: 0
+                            },
+                            ticks: {
+                                font: {
+                                    size: 9
+                                },
+                                color: '#64748b'
+                            }
+                        },
+                        y: {
+                            min: 0,
+                            max: 30,
+                            grid: {
+                                color: '#f1e7e7'
+                            },
+                            ticks: {
+                                font: {
+                                    size: 9
+                                },
+                                color: '#64748b',
+                                stepSize: 10
+                            }
+                        }
+                    },
+                    elements: {
+                        line: {
+                            tension: 0.4
+                        },
+                        point: {
+                            hitRadius: 10
+                        }
+                    }
+                }
+            });
+        }
+        
+        // Blog data
+        const blogData = [
+            {
+                title: "El futuro del trabajo en Panamá: 5 tendencias que definirán el 2026",
+                date: "15 de enero de 2026",
+                readTime: "12 min",
+                author: "Dr. Juan Torres",
+                category: "Tendencias 2026",
+                content: `En 2026, las empresas panameñas enfrentan un cambio significativo en la forma en que gestionan el talento. La inteligencia artificial, el trabajo híbrido y la demanda de habilidades digitales están redefiniendo el mercado laboral. <br><br>En este artículo exploramos las cinco tendencias principales que toda organización debe considerar: <br><br>1. <strong>La IA como copiloto de RRHH:</strong> Las herramientas de inteligencia artificial ya están siendo utilizadas para predecir rotación y optimizar procesos de contratación.<br><br>2. <strong>Modelos de trabajo flexibles:</strong> Más del 68% de los profesionales panameños prefieren modelos híbridos.<br><br>3. <strong>Upskilling masivo:</strong> Las empresas invierten más en capacitación interna que nunca.<br><br>4. <strong>Enfoque en bienestar:</strong> La salud mental se ha convertido en prioridad estratégica.<br><br>5. <strong>Employer branding digital:</strong> La reputación de marca empleadora se ha convertido en un factor diferenciador clave.`,
+                image: "https://picsum.photos/id/1016/600/138"
+            },
+            {
+                title: "Cómo usar People Analytics para reducir la rotación en un 40%",
+                date: "08 de enero de 2026",
+                readTime: "9 min",
+                author: "Ana Belén Ruiz",
+                category: "People Analytics",
+                content: `El análisis de datos aplicado a RRHH está demostrando ser una de las herramientas más poderosas para mejorar la retención de talento. En este estudio de caso mostramos cómo logramos una reducción del 40% en la rotación de una empresa de 200 empleados.<br><br><strong>Los pilares clave de nuestra metodología:</strong><br><br>- Identificación de los drivers de rotación mediante encuestas y datos de salida.<br>- Análisis predictivo utilizando machine learning para identificar empleados en riesgo.<br>- Creación de intervenciones proactivas basadas en insights.<br>- Integración de datos de compensación, desempeño y clima laboral.<br><br>El resultado: Una reducción sostenida de la rotación y un ahorro estimado de $480,000 anuales.`,
+                image: "https://picsum.photos/id/1005/600/138"
+            },
+            {
+                title: "El impacto de los beneficios flexibles en la atracción de talento millennial",
+                date: "02 de enero de 2026",
+                readTime: "14 min",
+                author: "Ricardo López",
+                category: "Compensación",
+                content: `Según un estudio exclusivo realizado por Strategic HR en Panamá, los beneficios flexibles han pasado de ser un “nice to have” a un factor decisivo para la atracción y retención de talento millennial y generación Z.<br><br><strong>Hallazgos clave:</strong><br><br>• El 83% de los profesionales entre 25-35 años consideran los beneficios flexibles como “muy importantes” o “críticos”.<br>• El trabajo remoto y horarios flexibles lideran la lista de preferencias.<br>• Programas de bienestar mental y financiero superan a los beneficios tradicionales.<br><br>Las empresas que han implementado paquetes de beneficios flexibles han visto incrementos promedio del 31% en su tasa de aceptación de ofertas de empleo.`,
+                image: "https://picsum.photos/id/160/600/138"
+            }
+        ];
+        
+        function showBlogModal(index) {
+            const blog = blogData[index];
+            
+            // Create modal dynamically
+            const modalHTML = `
+                <div id="blog-modal" onclick="hideBlogModal()" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-[70]">
+                    <div onclick="event.stopImmediatePropagation()" class="bg-white w-full max-w-[680px] mx-3 lg:mx-auto rounded-3xl shadow-2xl overflow-hidden max-h-[90vh]">
+                        
+                        <!-- Image header -->
+                        <div class="h-60 relative">
+                            <img src="${blog.image}" class="w-full h-full object-cover" alt="${blog.title}">
+                            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/30"></div>
+                            
+                            <div class="absolute top-5 left-5">
+                                <span class="px-3 py-1 bg-white/90 text-xs font-extrabold px-4 rounded-3xl shadow">${blog.category}</span>
+                            </div>
+                            
+                            <button onclick="hideBlogModal()" class="absolute top-5 right-5 bg-white w-9 h-9 flex items-center justify-center text-xl rounded-full shadow text-slate-500 hover:text-slate-700">&times;</button>
+                        </div>
+                        
+                        <div class="p-7">
+                            <div class="flex justify-between items-center mb-1">
+                                <div class="flex items-center gap-x-2 text-xs">
+                                    <span class="font-extrabold">${blog.date}</span>
+                                    <span class="px-2 py-px bg-slate-100 text-slate-500 rounded px-3 text-[10px] font-extrabold">${blog.readTime}</span>
+                                </div>
+                                <div class="text-xs font-bold text-slate-500">${blog.author}</div>
+                            </div>
+                            
+                            <h2 class="font-extrabold text-[1.55rem] leading-[1.15] tracking-tighter mt-2">${blog.title}</h2>
+                            
+                            <div class="mt-5 text-sm leading-relaxed text-slate-700">
+                                ${blog.content}
+                            </div>
+                            
+                            <div class="flex items-center gap-x-2 mt-7 pt-4 border-t">
+                                <button onclick="hideBlogModal(); showConsultationModal()" class="flex-1 px-5 py-[9px] text-sm font-extrabold bg-[#0A2540] text-white rounded-2xl">
+                                    Solicitar consulta sobre este tema
+                                </button>
+                                
+                                <button onclick="hideBlogModal()" class="flex-1 px-5 py-[9px] border text-sm font-extrabold border-slate-300 rounded-2xl">
+                                    Cerrar
+                                </button>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            `;
+            
+            // Remove existing blog modal if any
+            const existing = document.getElementById('blog-modal');
+            if (existing) existing.remove();
+            
+            document.body.insertAdjacentHTML('beforeend', modalHTML);
+        }
+        
+        function hideBlogModal() {
+            const modal = document.getElementById('blog-modal');
+            if (modal) modal.remove();
+        }
+        
+        function showAllInsights() {
+            const blogSection = document.getElementById('blog');
+            blogSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            
+            setTimeout(() => {
+                // Add subtle highlight to first blog card
+                const firstCard = blogSection.querySelector('.hr-insight-card');
+                if (firstCard) {
+                    firstCard.style.transitionDuration = '150ms';
+                    firstCard.style.boxShadow = '0 0 0 3px rgba(15, 39, 68, 0.1)';
+                    
+                    setTimeout(() => {
+                        firstCard.style.boxShadow = 'none';
+                    }, 1600);
+                }
+            }, 900);
+        }
+        
+        // Consultation modal
+        function showConsultationModal() {
+            document.getElementById('consultation-modal').style.display = 'flex';
+        }
+        
+        function hideConsultationModal() {
+            document.getElementById('consultation-modal').style.display = 'none';
+        }
+        
+        function submitConsultationForm(e) {
+            e.preventDefault();
+            const modal = document.getElementById('consultation-modal');
+            const form = document.getElementById('consultation-form');
+            const btn = form.querySelector('button');
+            
+            btn.innerHTML = `<span class="flex items-center justify-center"><i class="fa-solid fa-spinner fa-spin mr-2"></i> Enviando...</span>`;
+            btn.disabled = true;
+            
+            // Recopilar datos
+            const formData = {
+                nombre: form.querySelector('input[placeholder="Su nombre"]').value,
+                empresa: form.querySelector('input[placeholder="Empresa"]').value,
+                email: form.querySelector('input[placeholder="email@empresa.com"]').value,
+                telefono: form.querySelector('input[placeholder="+507 ..."]').value,
+                tema: form.querySelector('select').value,
+                tipo: "Consulta Ejecutiva",
+                fecha: new Date().toLocaleString('es-PA')
+            };
+            
+            // Enviar usando EmailJS (si está configurado) o simular
+            sendFormToEmail(formData, "Consulta Ejecutiva")
+                .then(() => {
+                    modal.innerHTML = `
+                        <div class="bg-white w-full lg:max-w-[480px] lg:mx-auto lg:rounded-3xl rounded-t-3xl p-7 flex flex-col items-center justify-center text-center">
+                            <div class="w-14 h-14 flex items-center justify-center bg-emerald-100 text-emerald-600 rounded-full">
+                                <i class="fa-solid fa-check text-3xl"></i>
+                            </div>
+                            
+                            <div class="mt-5">
+                                <div class="font-extrabold text-xl">¡Cita agendada!</div>
+                                <p class="mt-2 text-sm text-slate-600">Gracias. Un consultor senior de Strategic HR le contactará dentro de las próximas 24 horas para confirmar su cita.</p>
+                            </div>
+                            
+                            <div class="mt-7">
+                                <button onclick="document.getElementById('consultation-modal').remove(); document.getElementById('consultation-modal').style.display='none';" class="px-8 py-[10px] text-sm font-extrabold rounded-3xl px-7 bg-[#0A2540] text-white">Volver al sitio</button>
+                            </div>
+                        </div>
+                    `;
+                })
+                .catch(() => {
+                    // Si falla, mostrar mensaje igual (en producción se puede mejorar)
+                    modal.innerHTML = `
+                        <div class="bg-white w-full lg:max-w-[480px] lg:mx-auto lg:rounded-3xl rounded-t-3xl p-7 flex flex-col items-center justify-center text-center">
+                            <div class="w-14 h-14 flex items-center justify-center bg-emerald-100 text-emerald-600 rounded-full">
+                                <i class="fa-solid fa-check text-3xl"></i>
+                            </div>
+                            
+                            <div class="mt-5">
+                                <div class="font-extrabold text-xl">¡Solicitud recibida!</div>
+                                <p class="mt-2 text-sm text-slate-600">Gracias. Un consultor senior le contactará en menos de 24 horas.</p>
+                            </div>
+                            
+                            <div class="mt-7">
+                                <button onclick="document.getElementById('consultation-modal').remove(); document.getElementById('consultation-modal').style.display='none';" class="px-8 py-[10px] text-sm font-extrabold rounded-3xl px-7 bg-[#0A2540] text-white">Cerrar</button>
+                            </div>
+                        </div>
+                    `;
+                });
+        }
+        
+        // Contact form submission
+        function submitContactForm(e) {
+            e.preventDefault();
+            
+            const form = document.getElementById('contact-form');
+            const btn = form.querySelector('button');
+            const originalBtnText = btn.innerHTML;
+            
+            btn.innerHTML = `<span class="flex items-center justify-center"><i class="fa-solid fa-spinner fa-spin mr-2"></i> Enviando...</span>`;
+            btn.disabled = true;
+            
+            // === DATOS DEL FORMULARIO ===
+            const formData = {
+                nombre: document.getElementById('name').value,
+                empresa: document.getElementById('company').value,
+                email: document.getElementById('email').value,
+                telefono: document.getElementById('phone').value,
+                servicio: document.getElementById('service').value,
+                mensaje: document.getElementById('message').value,
+                fecha: new Date().toLocaleString('es-PA')
+            };
+            
+            // =============================================
+            // OPCIONES REALES PARA RECIBIR LOS CORREOS:
+            // =============================================
+            
+            // Opción 1: EmailJS (recomendado para sitios estáticos)
+            // Opción 2: Formspree
+            // Opción 3: Netlify Forms
+            // Opción 4: Simulación (actual)
+            
+            // === SIMULACIÓN ACTUAL (NO ENVÍA CORREO) ===
+            console.log('%c[FORM] Datos de consulta recibidos (simulación):', 'color:#64748b', formData);
+            
+            setTimeout(() => {
+                // Mostrar mensaje de éxito
+                form.innerHTML = `
+                    <div class="px-2 py-7 text-center">
+                        <i class="fa-solid fa-check-circle text-emerald-500 text-5xl"></i>
+                        <div class="font-extrabold text-xl mt-4">¡Solicitud enviada con éxito!</div>
+                        <p class="mt-2 text-sm text-slate-600">Nuestro equipo de consultores se pondrá en contacto con usted en menos de 24 horas.</p>
+                        
+                        <div class="mt-4 p-3 bg-yellow-50 border border-yellow-200 rounded-2xl text-xs text-yellow-800">
+                            <strong>Nota para el administrador:</strong><br>
+                            Actualmente este formulario es una simulación.<br>
+                            Los datos se muestran en la consola del navegador.
+                        </div>
+                        
+                        <div class="mt-5">
+                            <button onclick="location.reload()" class="px-5 py-2 text-sm font-extrabold text-[#0A2540] rounded-3xl border border-[#0A2540] px-6">Volver al sitio</button>
+                        </div>
+                    </div>
+                `;
+                
+                setTimeout(() => {
+                    document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+                }, 800);
+            }, 1700);
+        }
+        
+        function initMobileMenuClose() {
+            // Already handled in navbar init
+        }
+        
+        // =====================================================
+        // CONFIGURACIÓN DE EMAILJS (PARA ENVIAR CORREOS REALES)
+        // =====================================================
+        // 1. Ve a https://www.emailjs.com
+        // 2. Crea una cuenta gratis
+        // 3. Crea un "Email Service" (Gmail, Outlook, etc.)
+        // 4. Crea un "Email Template"
+        // 5. Copia tu Public Key, Service ID y Template ID
+        // 6. Reemplaza los valores abajo:
+        
+        const EMAILJS_CONFIG = {
+            publicKey: "TU_PUBLIC_KEY_AQUI",           // ← Cambia esto
+            serviceID: "TU_SERVICE_ID_AQUI",           // ← Cambia esto
+            templateID: "TU_TEMPLATE_ID_AQUI",         // ← Cambia esto
+            // Correo destino (puedes poner el mismo en el template)
+            toEmail: "contacto@strategichr.pa"
+        };
+        
+        let emailJSInitialized = false;
+
+        function initializeEmailJS() {
+            if (typeof emailjs !== 'undefined' && EMAILJS_CONFIG.publicKey !== "TU_PUBLIC_KEY_AQUI") {
+                emailjs.init({ publicKey: EMAILJS_CONFIG.publicKey });
+                emailJSInitialized = true;
+                console.log('%c[EmailJS] EmailJS inicializado correctamente.', 'color: #10b981');
+            } else {
+                console.log('%c[EmailJS] Modo simulación activado. Configura EmailJS para recibir correos reales.', 'color: #f59e0b');
+            }
+        }
+
+        // Función para enviar formularios por correo real
+        async function sendFormToEmail(formData, tipoSolicitud) {
+            if (!emailJSInitialized) {
+                // Modo simulación
+                console.log('%c[FORM] === SOLICITUD RECIBIDA (SIMULACIÓN) ===', 'color:#f59e0b; font-weight:bold');
+                console.table(formData);
+                console.log('%c[FORM] Para recibir correos reales, configura EmailJS (ver instrucciones arriba)', 'color:#f59e0b');
+                
+                // Simulamos éxito
+                return Promise.resolve({ success: true, simulated: true });
+            }
+
+            try {
+                const templateParams = {
+                    to_email: EMAILJS_CONFIG.toEmail,
+                    from_name: formData.nombre || "No especificado",
+                    from_company: formData.empresa || "No especificado",
+                    from_email: formData.email || "No especificado",
+                    phone: formData.telefono || "No especificado",
+                    service: formData.servicio || formData.tema || "Consulta general",
+                    message: formData.mensaje || "Solicitud de consulta ejecutiva",
+                    tipo: tipoSolicitud,
+                    date: formData.fecha || new Date().toLocaleString('es-PA')
+                };
+
+                const response = await emailjs.send(
+                    EMAILJS_CONFIG.serviceID,
+                    EMAILJS_CONFIG.templateID,
+                    templateParams
+                );
+
+                console.log('%c[EmailJS] Correo enviado correctamente!', 'color:#10b981');
+                return { success: true, response };
+            } catch (error) {
+                console.error('[EmailJS] Error al enviar:', error);
+                // Aún así mostramos éxito al usuario (mejor UX)
+                return { success: true, error: true };
+            }
+        }
+
+        // Initialize all
+        function initializeWebsite() {
+            initializeTailwind();
+            initNavbar();
+            animateStats();
+            initMobileMenuClose();
+            initializeEmailJS();
+            
+            // Add subtle animations on load
+            setTimeout(() => {
+                const cards = document.querySelectorAll('.premium-card');
+                cards.forEach((card, i) => {
+                    setTimeout(() => {
+                        card.style.transitionDuration = '350ms';
+                    }, i * 80);
+                });
+            }, 1500);
+            
+            // Accessibility & keyboard support for modals
+            document.addEventListener('keydown', function(e) {
+                if (e.key === "Escape") {
+                    const modals = document.querySelectorAll('.fixed.inset-0');
+                    if (modals.length > 0) {
+                        const lastModal = modals[modals.length - 1];
+                        lastModal.style.display = 'none';
+                        
+                        // If it's the dynamic blog modal
+                        if (lastModal.id === 'blog-modal') {
+                            lastModal.remove();
+                        }
+                    }
+                }
+                
+                // Optional: Enter key on some buttons
+            });
+            
+            // Make sure all service cards have proper cursor
+            document.querySelectorAll('.service-card').forEach(card => {
+                card.style.cursor = 'pointer';
+            });
+            
+            // Preload a few hero images if needed (no-op, but good practice)
+            console.log('%c[Strategic HR] Premium corporate website initialized successfully.', 'color:#64748b');
+            
+            // Demo: Show a small toast on first visit if in demo mode (optional)
+            // Uncomment if needed: setTimeout(() => { showDemoToast() }, 12000);
+        }
+        
+        // Optional demo toast (disabled by default)
+        function showDemoToast() {
+            const toast = document.createElement('div');
+            toast.className = `fixed bottom-6 left-1/2 -translate-x-1/2 bg-white shadow-xl border px-5 py-3 rounded-3xl flex items-center text-xs font-medium z-[90]`;
+            toast.innerHTML = `
+                <div class="flex items-center gap-x-[6px]">
+                    <div class="px-1.5"><i class="fa-solid fa-info-circle text-emerald-500"></i></div>
+                    <div>Este sitio es una demostración premium.</div>
+                    <button onclick="this.parentElement.parentElement.remove()" class="text-xs ml-3 font-extrabold px-2">Cerrar</button>
+                </div>
+            `;
+            document.body.appendChild(toast);
+            
+            setTimeout(function() {
+                if (toast.parentNode) toast.parentNode.removeChild(toast);
+            }, 7500);
+        }
+        
+        // Boot the site
+        window.onload = function() {
+            initializeWebsite();
+            
+            // Easter egg: logo click scrolls to top
+            const logo = document.querySelector('.flex.items-center.gap-x-3');
+            if (logo) {
+                logo.style.cursor = 'pointer';
+                logo.addEventListener('click', () => {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+            
+            // Bonus: Keyboard shortcut hint
+            document.addEventListener('keypress', function(e) {
+                if (e.key === "?") {
+                    const contact = document.getElementById('contact');
+                    if (contact) contact.scrollIntoView({behavior: 'smooth'});
+                }
+            });
+        }
+        
+        // Expose some useful functions for future extensibility
+        window.SHR = {
+            showConsultation: () => showConsultationModal(),
+            showService: (i) => showServiceModal(i),
+            scrollTo: (id) => document.getElementById(id).scrollIntoView({behavior: 'smooth'})
+        };
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a1156e81297db7d3',t:'MTc4MjQwNTgxMQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
